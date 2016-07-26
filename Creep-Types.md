@@ -1,0 +1,81 @@
+The list of creep types reflects only the current state of development and is not complete. On the other hand it's also a matter of taste, valuation, experience or opinion which and how or how many different creeps are needed. So this list may never be complete (or you may want to add your own types). 
+
+Some words about spawning and sizing of creeps:  
+> The spawn will always try to build as many and as big creeps as possible. Thus each *Setup* contains limitations how big or how many creeps it is allowed to produce. 
+> Those limits may get exceeded: If the current value is below a threshold it will be assumed to be valid to produce, but the new creep may finally exceed the threshold.  
+>
+> A regular probe of the spawn will occur every 10 loops. It will then check if it's possible to produce a new creep using this order:   
+>  1. Worker  
+>  2. Claimer  
+>  3. Pioneer (not yet)  
+>  4. Melee  
+>  5. Ranger  
+>  6. Healer (not yet)  
+
+Some words about target assignment for Actions:   
+> An Action can only be assigned, if there is also a valid target. Most Actions limit target assignments to a certain amount of max creeps (e.g. only one creep per construction site).
+
+# 1. Worker
+
+  The worker is the most important unit, which is able to do most of the work to establish your base and infrastructure.
+
+  * __Setup__
+
+    *Body:* An equal amount of CARRY, WORK & MOVE parts. Currently limited to up to 6 of each part.
+
+    *Spawning:*
+      * The total amount is limited to a total count wich is calculated considering the number of sources and their "accessible fields", which is the number of walkable fields next to a source.   
+        Max count formula: `(spawn.room.sourceAccessibleFields * 1.2) + (spawn.room.sources.length * 2)` 
+      * The total weight (energy cost of all workers in the room) is also limited considering the amount of sources.  
+        Max weight formula: `spawn.room.sources.length * 3000`
+      * Will not spawn if available energy (Spawn + Extensions) is below 50%
+
+  * __Behaviour__
+
+    The creep will always check if it has a memorized action and if its target is still valid. Otherwise it will demand a new order.
+    To assigning a new action, a certain order of possible actions will be probed and the first valid action will be assigned.
+     
+    Action priorization depends on 2 questions:
+    * Does the creep carry any energy?
+    * Are there any enemy creeps in the same room  
+
+    __Action priority__
+      * _Carrying no energy & no enemy creeps present_
+        * Picking
+        * Harvesting
+        * Withdrawing
+        * Idle
+      * _Carrying no energy & enemy creeps present_
+        * Withdrawing
+        * Harvesting
+        * Idle
+      * _Carrying some energy & no creeps present_
+        * Picking
+        * Feeding
+        * Repairing (urgents)
+        * Building
+        * Storing
+        * Upgrading
+        * Idle
+      * _Carrying some energy & enemy creeps present_
+        * Feeding
+        * Fueling
+        * Repairing (urgents)
+        * Building
+        * Storing
+        * Upgrading
+        * Idle
+
+    > To differenciate beyond the flat list of priorities, each Action has its own limitations when it is valid.  
+    > e.g. storing is only valid when there is at least one creep already upgrading etc.
+ 
+# 2. Claimer
+*// TODO*  
+# 3. Pioneer
+*// TODO*
+# 4. Melee
+*// TODO*  
+# 5. Ranger
+*// TODO*  
+# 6. Healer
+*// TODO*  
