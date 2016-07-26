@@ -21,4 +21,4 @@ Have a good time!
 [cyberblast](https://github.com/cyberblast/screeps.behaviour-action-pattern)  
 2016 July
 
-Next Topic: [Description & General Principle](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Description-&-General-Principle)
+Next Page: [Description & General Principle](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Description-&-General-Principle)
