@@ -79,9 +79,18 @@ if( flags && flags.length > 0 ) return flags[0];
 
 # 7. Harvesting  
 
+Harvest energy from a source. 
+
+Target assignment will set the source with least amount of currently harvesting creeps and will never assign more than 1.5 times the amount of accessible fields (walkable fields next to the source). 
 
 # 8. Healing  
 
+Heal injured creeps. 
+
+Move to assigned target creep. If the target is wounded & adjacent it will be healed. Otherwise, if its within 3 fields range a ranged heal will be executed.  
+
+Target assignment will assign the creep with highest diffenerce to its max Hits.  
+If there is no wounded creep a melee gets assigned, otherwise a ranger or finally any owned creep.
 
 # 9. Idle  
 
