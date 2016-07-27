@@ -9,7 +9,7 @@ Wiki V1 still under construction:
   - [x] Melee  
   - [x] Ranger  
   - [x] Healer
-- [ ] Actions 
+- [x] Actions 
   - [x] Building  
   - [x] Claiming  
   - [x] Defending  
@@ -23,9 +23,9 @@ Wiki V1 still under construction:
   - [x] Picking  
   - [x] Repairing  
   - [x] Settling  
-  - [ ] Storing  
-  - [ ] Upgrading  
-  - [ ] Withdrawing  
+  - [x] Storing  
+  - [x] Upgrading  
+  - [x] Withdrawing  
 - [ ] Settings  
   - [ ] Global Parameters
   - [ ] How to adjust Population
