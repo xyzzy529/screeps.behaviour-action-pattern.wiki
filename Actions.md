@@ -37,7 +37,20 @@ Once the controller is claimed, the claim flag will be replaced with an settle f
 
 # 3. Defending  
 
+Attacking the closest hostile creep in the room. Hostile healers preferred.  
 
+* If the defending creep is a melee:  
+  * Move to the assigned hostile if the defending creep is not standing inside a rampart or would not leave a rampart with that move. 
+  * Try to attack the target
+  * If the target is out of range attack any adjacent enemy creep.
+
+* If the defending creep is a ranger: 
+  * if distance to target > 3 & next field is not a rampart approach target
+  * if distance to target < 3 move away from target
+  * if more than 2 creeps within 3 fields range do a mass attack
+  * else if target is within range attack it
+  * else if there is any other enemy in range attack it
+   
 # 4. Feeding  
 
 
