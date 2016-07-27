@@ -1,4 +1,4 @@
-This repository contains code for [Screeps](https://screeps.com/), a game where you have to develop code to control minions (creeps). 
+[This repository](https://github.com/cyberblast/screeps.behaviour-action-pattern) contains code for [Screeps](https://screeps.com/), a game where you have to develop code to control minions (creeps). 
 I will not explain the game itself any further - just go there and have your own look at it. 
 
 After playing the tutorial and doing the first steps on my own, I thought of a better approach than the simple fixed role pattern presented in the tutorial - this is a first trial.
@@ -18,7 +18,7 @@ I don't know how much time I can spend and how fast this will develop and will a
 
 Have a good time! 
 
-[cyberblast](https://github.com/cyberblast/screeps.behaviour-action-pattern)  
+[cyberblast](mailto:git@cyberblast.org?subject=screeps.behaviour-action-pattern)  
 2016 July
 
 Next Page: [Description & General Principle](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Description-&-General-Principle)
