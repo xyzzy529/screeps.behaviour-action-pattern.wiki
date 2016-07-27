@@ -9,9 +9,5 @@ Welcome to the screeps.behaviour-action-pattern wiki!
 [Actions](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions)  
 [Settings & Tuning](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Settings-&-Tuning)
 
-**Facility:**  
-[Pages Directory](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/_pages)  
-[Wiki Status](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Wiki-Status)
-
 **Contact:**  
 [cyberblast](mailto:git@cyberblast.org?subject=screeps.behaviour-action-pattern)
