@@ -118,9 +118,15 @@ If there is no target in the room the flag will be removed.
 
 # 11. Picking  
 
+Pick up some resources laying on the ground. 
+
+Target assignment will prefer non-energy resources.
 
 # 12. Repairing  
 
+Repair damaged structures. 
+
+Target assignment will only assign urgent cases with hits below a configurable threshold (`LIMIT_CREEP_REPAIRING = 1000`).
 
 # 13. Settling  
 
