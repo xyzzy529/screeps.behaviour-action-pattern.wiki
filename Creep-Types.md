@@ -1,3 +1,11 @@
+**Contents:**  
+[1. Worker](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#1-worker)  
+[2. Claimer](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#2-claimer)  
+[3. Pioneer](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#3-pioneer)  
+[4. Melee](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#4-melee)  
+[5. Ranger](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#5-ranger)  
+[6. Healer](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#6-healer)  
+
 The list of creep types reflects only the current state of development and is not complete. On the other hand it's also a matter of taste, valuation, experience or opinion which and how or how many different creeps are needed. So this list may never be complete (or you may want to add your own types). 
 
 Some words about spawning and sizing of creeps:  
