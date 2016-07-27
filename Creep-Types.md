@@ -78,15 +78,29 @@ Some words about target assignment for Actions:
     *Body:* 2 CLAIM & 2 MOVE parts. 
 
     *Spawning:*
-      * The total amount is limited to the number Claim Flags (white) in the game.  
-      * Will not spawn if available energy (Spawn + Extensions) is below 90% or Controller Level below 4
+      * The total amount is limited to the number claim flags (white) in the game.  
+      * Will not spawn if available energy (Spawn + Extensions) is below 90% or Controller Level below 4.
 
   * __Behaviour__
 
-    The creep will move to the room with the flag and start claiming (which means claim or reserve (when GCL not sufficient) or attack (when owned by another player) the controller). 
+    The creep will move to the room with the claim flag and start claiming (which means claim or reserve (when GCL not sufficient) or attack (when owned by another player) the controller). Will replace the claim flag with a settle flag once the controller is claimed. 
 
 # 3. Pioneer
-*// TODO*
+
+  The pioneer is a worker with a different behaviour and other spawning rules. It is used to set up the first structures in newly claimed rooms. 
+
+  * __Setup__
+
+    *Body:* An equal amount of CARRY, WORK & MOVE parts. At least two of each and currently limited to up to 6 of each part.
+
+    *Spawning:*
+      * The total amount is limited to three times the number settle flags (grey) in the game.  
+      * Will not spawn if available energy (Spawn + Extensions) is below 75% or Controller Level below 4.
+
+  * __Behaviour__
+
+    The creep will move to the room with the settle flag and behave like a normal worker. Removes the settle flag once the first spawn is constructed. 
+
 # 4. Melee
 *// TODO*  
 # 5. Ranger
