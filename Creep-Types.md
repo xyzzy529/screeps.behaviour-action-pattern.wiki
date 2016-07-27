@@ -7,10 +7,10 @@ Some words about spawning and sizing of creeps:
 > A regular probe of the spawn will occur every 10 loops. It will then check if it's possible to produce a new creep using this order:   
 >  1. Worker  
 >  2. Claimer  
->  3. Pioneer (not yet)  
+>  3. Pioneer  
 >  4. Melee  
 >  5. Ranger  
->  6. Healer (not yet)  
+>  6. Healer  
 
 Some words about target assignment for Actions:   
 > An Action can only be assigned, if there is also a valid target. Most Actions limit target assignments to a certain amount of max creeps (e.g. only one creep per construction site).
