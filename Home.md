@@ -3,5 +3,10 @@ Welcome to the screeps.behaviour-action-pattern wiki!
 Intro:  
 [About this repository](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/About-this-repository)  
 [Description & General Principle](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Description-&-General-Principle)  
-More:  
-[Pages Directory](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/_pages)
+Reference: 
+[Creep Types](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types)  
+Actions  
+Settings & Tuning  
+Facility:  
+[Pages Directory](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/_pages) 
+[Wiki Status](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Wiki-Status)
