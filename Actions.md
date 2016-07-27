@@ -156,3 +156,5 @@ Upgrade the controller.
 Draw energy out of the storage. 
 
 Is only possible, when the available energy (Spawn + Extensions) is below 100% or the total missing energy in all towers sums up to at least 500. 
+
+Next Page: [Settings & Tuning](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Settings-&-Tuning)
