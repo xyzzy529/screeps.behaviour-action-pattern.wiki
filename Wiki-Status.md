@@ -10,19 +10,19 @@ Wiki V1 still under construction:
   - [x] Ranger  
   - [x] Healer
 - [ ] Actions 
-  - [ ] Building  
-  - [ ] Claiming  
-  - [ ] Defending  
-  - [ ] Feeding  
-  - [ ] Fueling  
-  - [ ] Guarding  
-  - [ ] Harvesting  
-  - [ ] Healing  
-  - [ ] Idle  
-  - [ ] Invading  
-  - [ ] Picking  
-  - [ ] Repairing  
-  - [ ] Settling  
+  - [x] Building  
+  - [x] Claiming  
+  - [x] Defending  
+  - [x] Feeding  
+  - [x] Fueling  
+  - [x] Guarding  
+  - [x] Harvesting  
+  - [x] Healing  
+  - [x] Idle  
+  - [x] Invading  
+  - [x] Picking  
+  - [x] Repairing  
+  - [x] Settling  
   - [ ] Storing  
   - [ ] Upgrading  
   - [ ] Withdrawing  
