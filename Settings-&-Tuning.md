@@ -44,7 +44,7 @@ A regular probe of the spawn will occur every 10 loops. It will then check if it
  5. Ranger  
  6. Healer  
  
-The spawn will probe isValidSetup for each type to determine, if a creep of this type should be build.  
+The spawn will probe Setup.isValidSetup(spawn) for each type to determine, if a creep of this type should be build (where *Setup* is refered to as the creep types Setup object).  
 
 There are 2 options to modify spawning rates:  
  1. overriding *isValidSetup* in the creep types Setup file to define a completely custom rule  
