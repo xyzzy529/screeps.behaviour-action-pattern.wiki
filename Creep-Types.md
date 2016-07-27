@@ -8,21 +8,6 @@ The list of creep types reflects only the current state of development and is no
 [5. Ranger](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#5-ranger)  
 [6. Healer](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#6-healer)  
 
-Some words about spawning and sizing of creeps:  
-> The spawn will always try to build as many and as big creeps as possible. Thus each *Setup* contains limitations how big or how many creeps it is allowed to produce. 
-> Those limits may get exceeded: If the current value is below a threshold it will be assumed to be valid to produce, but the new creep may finally exceed the threshold.  
->
-> A regular probe of the spawn will occur every 10 loops. It will then check if it's possible to produce a new creep using this order:   
->  1. Worker  
->  2. Claimer  
->  3. Pioneer  
->  4. Melee  
->  5. Ranger  
->  6. Healer  
-
-Some words about target assignment for Actions:   
-> An Action can only be assigned, if there is also a valid target. Most Actions limit target assignments to a certain amount of max creeps (e.g. only one creep per construction site).
-
 # 1. Worker
 
   The worker is the most important unit, which is able to do most of the work to establish your base and infrastructure.
