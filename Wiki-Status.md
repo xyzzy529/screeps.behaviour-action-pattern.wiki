@@ -2,12 +2,29 @@ Wiki V1 still under construction:
 
 - [x] About the repository
 - [x] Description & General Principle
-- [ ] Creep Types
+- [x] Creep Types
   - [x] Worker
   - [x] Claimer  
-  - [ ] Pioneer
-  - [ ] Melee  
-  - [ ] Ranger  
-  - [ ] Healer
-- [ ] Actions
-- [ ] Settings
+  - [x] Pioneer
+  - [x] Melee  
+  - [x] Ranger  
+  - [x] Healer
+- [ ] Actions  3.1. Building  
+  - [ ] Claiming  
+  - [ ] Defending  
+  - [ ] Feeding  
+  - [ ] Fueling  
+  - [ ] Guarding  
+  - [ ] Harvesting  
+  - [ ] Healing  
+  - [ ] Idle  
+  - [ ] Invading  
+  - [ ] Picking  
+  - [ ] Repairing  
+  - [ ] Settling  
+  - [ ] Storing  
+  - [ ] Upgrading  
+  - [ ] Withdrawing  
+- [ ] Settings  
+  - [ ] Global Parameters
+  - [ ] How to adjust Population
