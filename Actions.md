@@ -2,22 +2,22 @@ An action is a particular activity or a task a creep gets assigned to work on. M
 The creep will memorize which task and target it got assigned and commonly resume working on it the next loop. 
 
 **Contents:**  
-1. Building  
-2. Claiming  
-3. Defending  
-4. Feeding  
-5. Fueling  
-6. Guarding  
-7. Harvesting  
-8. Healing  
-9. Idle  
-10. Invading  
-11. Picking  
-12. Repairing  
-13. Settling  
-14. Storing  
-15. Upgrading  
-16. Withdrawing  
+[1. Building](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#1-building)  
+[2. Claiming](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#2-claiming)  
+[3. Defending](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#3-defending)  
+[4. Feeding](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#4-feeding)  
+[5. Fueling](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#5-fueling)  
+[6. Guarding](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#6-guarding)  
+[7. Harvesting](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#7-harvesting)  
+[8. Healing](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#8-healing)  
+[9. Idle](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#9-idle)  
+[10. Invading](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#10-invading)  
+[11. Picking](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#11-picking)  
+[12. Repairing](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#12-repairing)  
+[13. Settling](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#13-settling)  
+[14. Storing](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#14-storing)  
+[15. Upgrading](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#15-upgrading)  
+[16. Withdrawing](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#16-withdrawing)  
 
 
 # 1. Building  
