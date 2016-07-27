@@ -63,7 +63,7 @@ Fill energy of towers (or nukers - not yet implemented).
 Target assignment will only assign towers with energy below a certain value if there are no enemy creeps in the room.  
 Formula: `tower.energy < tower.energyCapacity * (1-(0.18/tower.room.towers.length))` 
 
-> For comaprison:   
+> For comparison:   
 > When there is no enemy creep, towers will only use up to `0.2/tower.room.towers.length` of their energy for repairs
 
 # 6. Guarding  
