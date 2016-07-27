@@ -148,3 +148,5 @@ The list of creep types reflects only the current state of development and is no
     > **This part in not yet finished!** Following will currently stop at the room border :/
 
     Otherwise it will move to a nearby defense flag and start *guarding* (wait for enemies). 
+
+Next Page: [Actions](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions)
