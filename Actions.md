@@ -53,12 +53,27 @@ Attacking the closest hostile creep in the room. Hostile healers preferred.
    
 # 4. Feeding  
 
+Fill energy of Spawn and Extensions. 
 
 # 5. Fueling  
 
+Fill energy of towers or nukers.
 
 # 6. Guarding  
 
+Move to a defense flag and wait for entering hostile creeps. 
+
+Flag assignment will first try to distribute creep types equally (same amount of melees at each flag etc.. ), then look for the nearest flag.
+
+Formula: ```  
+var flags = _.sortBy(_.filter(Game.flags, function(f){ return f.color == FLAG_COLOR.defense; }),  
+   function(o) {  
+      var occupation = ( o.creeps && o.creeps[creep.memory.setup] ? o.creeps[creep.memory.setup].length : 0);  
+      var distance = creep.pos.getRangeTo(o);  
+      return (occupation + (distance == Infinity ? 0.9 : distance/100));  
+    }  
+);  
+if( flags && flags.length > 0 ) return flags[0];```
 
 # 7. Harvesting  
 
