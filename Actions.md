@@ -113,12 +113,12 @@ Otherwise the creeps moves into the room with invade flag.
 
 Inside the room targets will be assigned using the following priority:  
 * nearest hostile healer (creeps having a HEAL part)
+* nearest hostile offensive (creeps having a ATTACK or RANGED_ATTACK part)
+* nearest hostile tower
 * nearest hostile creep
 * nearest hostile spawn
 * nearest hostile structure
 * nearest hostile construction site
-
-> This priorization requires a refactoring as it is missing hostile towers - they should get some more attention!
 
 If there is no target in the room the flag will be removed. 
 
@@ -142,12 +142,16 @@ Move to an other room.
 
 # 14. Storing  
 
-*// TODO*
+Put energy into the storage. 
+
+Is only possible, when there is at least one creep upgrading and the amount of energy is below a configurable limit (`LIMIT_STORAGE_ENERGY = 500000`).
 
 # 15. Upgrading  
 
-*// TODO*
+Upgrade the controller.
 
 # 16. Withdrawing  
 
-*// TODO*
+Draw energy out of the storage. 
+
+Is only possible, when the available energy (Spawn + Extensions) is below 100% or the total missing energy in all towers sums up to at least 500. 
