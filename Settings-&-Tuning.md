@@ -37,18 +37,18 @@ The spawn will always try to build as many and as big creeps as possible. Thus e
 Those limits may get exceeded: If the current value is below a threshold it will be assumed to be valid to produce, but the new creep may finally exceed the threshold.  
 
 A regular probe of the spawn will occur every 10 loops. It will then check if it's possible to produce a new creep using this order:   
-1. Worker  
-2. Claimer  
-3. Pioneer  
-4. Melee  
-5. Ranger  
-6. Healer  
+ 1. Worker  
+ 2. Claimer  
+ 3. Pioneer  
+ 4. Melee  
+ 5. Ranger  
+ 6. Healer  
  
 The spawn will probe isValidSetup for each type to determine, if a creep of this type should be build.  
 
-There are 2 options to modify spawning rates: 
-1. overriding *isValidSetup* in the creep types Setup file to define a completely custom rule
-2. adjusting some certain other values which will be combined using the standard *isValidSetup*
+There are 2 options to modify spawning rates:  
+ 1. overriding *isValidSetup* in the creep types Setup file to define a completely custom rule  
+ 2. adjusting some certain other values which will be combined using the standard *isValidSetup*  
 
 For option 1 it's quite simple. Return true when a creep should be built.  
 For option 2 I'm going to describe the parameters.  
