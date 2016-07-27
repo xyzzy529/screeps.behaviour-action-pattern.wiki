@@ -57,7 +57,13 @@ Fill energy of Spawn and Extensions.
 
 # 5. Fueling  
 
-Fill energy of towers or nukers.
+Fill energy of towers (or nukers - not yet implemented). 
+
+Target assignment will only assign towers with energy below a certain value if there are no enemy creeps in the room.  
+Formula: `tower.energy < tower.energyCapacity * (1-(0.18/tower.room.towers.length))` 
+
+> For comaprison:   
+> When there is no enemy creep, towers will only use up to `0.2/tower.room.towers.length` of their energy for repairs
 
 # 6. Guarding  
 
@@ -130,13 +136,18 @@ Target assignment will only assign urgent cases with hits below a configurable t
 
 # 13. Settling  
 
+Move to an other room. 
+
+> This Action requires some refactoring. Most behaviours/actions requiring moving to another room don't use this Action and target assignments often can't be done from within this Action. 
 
 # 14. Storing  
 
+*// TODO*
 
 # 15. Upgrading  
 
+*// TODO*
 
 # 16. Withdrawing  
 
-
+*// TODO*
