@@ -1,3 +1,6 @@
+**Contents:**  
+[1. Global Parameters](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Settings-&-Tuning#1-global-parameters)  
+[2. How to adjust Population?](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Settings-&-Tuning#2-how-to-adjust-population)
 
 # 1. Global Parameters
 
