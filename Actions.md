@@ -1,5 +1,6 @@
 An action is a particular activity or a task a creep gets assigned to work on. Most tasks also require a target.  
-The creep will memorize which task and target it got assigned and commonly resume working on it the next loop. 
+Additionally to the rules described below, most Actions limit target assignments to a certain amount of max creeps (e.g. only one creep per construction site).  
+The creep will memorize which task and target it got assigned and commonly resume working on it the next loop.  
 
 **Contents:**  
 [1. Building](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#1-building)  
