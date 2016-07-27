@@ -71,3 +71,5 @@ __Parameters to adjust spawning rates__
 
 * Setup.maxWeight(spawn)  
   Population is not only profiled using creep counts, but also using their weight, which is their price of energy. This function defines the maximal sum of weight from all creeps of that type, which is allowed at a time. May refer to room or game population (Setup.globalMeasurement). 
+
+Back to [Wiki Home](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki)
