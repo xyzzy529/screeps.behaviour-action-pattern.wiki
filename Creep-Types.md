@@ -128,6 +128,21 @@ Some words about target assignment for Actions:
     Otherwise it will move to a nearby defense flag and start *guarding* (wait for enemies). 
 
 # 5. Ranger
-*// TODO*  
+
+  The ranger is a long range soldier. 
+
+  * __Setup__
+
+    *Body:* An equal amount of RANGED_ATTACK & MOVE, currently limited to up to 2 parts each.
+
+    *Spawning:*
+      * The total amount is limited to the number of defense flags (yellow) in the game.  
+      * Will not spawn if available energy (Spawn + Extensions) is below 80% or controller level below 3.
+
+  * __Behaviour__
+
+    If the melee creep is in one of your rooms and there are enemy creeps it will start *defending* (approach enemy and attack, but will not enter ramparts and try to stay at a range of 3 fields to the enemy).  
+    Otherwise it will move to a nearby defense flag and start *guarding* (wait for enemies). 
+
 # 6. Healer
 *// TODO*  
