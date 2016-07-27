@@ -141,8 +141,25 @@ Some words about target assignment for Actions:
 
   * __Behaviour__
 
-    If the melee creep is in one of your rooms and there are enemy creeps it will start *defending* (approach enemy and attack, but will not enter ramparts and try to stay at a range of 3 fields to the enemy).  
+    If the ranger creep is in one of your rooms and there are enemy creeps it will start *defending* (approach enemy and attack, but will not enter ramparts and try to stay at a range of 3 fields to the enemy).  
     Otherwise it will move to a nearby defense flag and start *guarding* (wait for enemies). 
 
 # 6. Healer
-*// TODO*  
+
+  The healer will cure wounded creeps. 
+
+  * __Setup__
+
+    *Body:* 1 HEAL, 1 MOVE
+
+    *Spawning:*
+      * The total amount is limited to the number of defense flags (yellow) in the game.  
+      * Will not spawn if available energy (Spawn + Extensions) is below 80% or controller level below 5.
+
+  * __Behaviour__
+
+    If the healer creep is in one of your rooms and there are enemy creeps it will start *healing* (cure wounded or approach friendly creeps).  
+    If there are destroy (orange) or invade (red) flags in the game it will start *healing* (to follow leaving creeps).  
+    > **This part in not yet finished!** Following will currently stop at the room border :/
+
+    Otherwise it will move to a nearby defense flag and start *guarding* (wait for enemies). 
