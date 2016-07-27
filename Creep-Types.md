@@ -144,9 +144,7 @@ The list of creep types reflects only the current state of development and is no
   * __Behaviour__
 
     If the healer creep is in one of your rooms and there are enemy creeps it will start *healing* (cure wounded or approach friendly creeps).  
-    If there are destroy (orange) or invade (red) flags in the game it will start *healing* (to follow leaving creeps).  
-    > **This part in not yet finished!** Following will currently stop at the room border :/
-
+    If there are destroy (orange) or invade (red) flags in the game it will start *settling* to support attacking creeps.  
     Otherwise it will move to a nearby defense flag and start *guarding* (wait for enemies). 
 
 Next Page: [Actions](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions)
