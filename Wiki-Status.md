@@ -4,7 +4,7 @@ Wiki V1 still under construction:
 - [x] Description & General Principle
 - [ ] Creep Types
   - [x] Worker
-  - [ ] Claimer  
+  - [x] Claimer  
   - [ ] Pioneer
   - [ ] Melee  
   - [ ] Ranger  
