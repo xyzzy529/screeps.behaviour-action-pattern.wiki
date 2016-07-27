@@ -6,7 +6,7 @@ Welcome to the screeps.behaviour-action-pattern wiki!
 
 **Reference:**  
 [Creep Types](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types)  
-Actions  
+[Actions](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions)  
 Settings & Tuning
 
 **Facility:**  
