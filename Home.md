@@ -9,4 +9,6 @@ Actions
 Settings & Tuning  
 **Facility:**  
 [Pages Directory](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/_pages)  
-[Wiki Status](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Wiki-Status)
+[Wiki Status](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Wiki-Status)  
+**Contact:**  
+[cyberblast](mailto:git@cyberblast.org?subject=screeps.behaviour-action-pattern)
