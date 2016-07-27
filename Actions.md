@@ -94,9 +94,27 @@ If there is no wounded creep a melee gets assigned, otherwise a ranger or finall
 
 # 9. Idle  
 
+It seems as if there is nothing the creep can actually do. So get out of the way of the busy creeps! 
+
+The creep will move to the idle flag (green) of the current room, or of the creeps home room (spawning) if there is no idle flag in the current room. This Action will not get memorized but the creeps action memory gets erased (to force a retry in the next loop). 
 
 # 10. Invading  
 
+Attack every enemy and enemy structures in a room. 
+
+If there are any destroy flags, those will be targeted first.  
+Otherwise the creeps moves into the room with invade flag.  
+
+Inside the room targets will be assigned using the following priority:  
+* nearest hostile healer (creeps having a HEAL part)
+* nearest hostile creep
+* nearest hostile spawn
+* nearest hostile structure
+* nearest hostile construction site
+
+> This priorization requires a refactoring as it is missing hostile towers - they should get some more attention!
+
+If there is no target in the room the flag will be removed. 
 
 # 11. Picking  
 
