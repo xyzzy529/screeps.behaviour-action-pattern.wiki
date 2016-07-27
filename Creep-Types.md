@@ -6,7 +6,7 @@
 [5. Ranger](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#5-ranger)  
 [6. Healer](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#6-healer)  
 
-The list of creep types reflects only the current state of development and is not complete. On the other hand it's also a matter of taste, valuation, experience or opinion which and how or how many different creeps are needed. So this list may never be complete (or you may want to add your own types). 
+The list of creep types reflects only the current state of development and is not complete. On the other hand it's also a matter of taste, valuation, experience or opinion which and how or how many different creep types are needed. So this list may never be complete (or you may want to add your own types). 
 
 Some words about spawning and sizing of creeps:  
 > The spawn will always try to build as many and as big creeps as possible. Thus each *Setup* contains limitations how big or how many creeps it is allowed to produce. 
@@ -86,8 +86,8 @@ Some words about target assignment for Actions:
     *Body:* 2 CLAIM & 2 MOVE parts. 
 
     *Spawning:*
-      * The total amount is limited to the number claim flags (white) in the game.  
-      * Will not spawn if available energy (Spawn + Extensions) is below 90% or Controller Level below 4.
+      * The total amount is limited to the number of claim flags (white) in the game.  
+      * Will not spawn if available energy (Spawn + Extensions) is below 90% or controller level below 4.
 
   * __Behaviour__
 
@@ -102,15 +102,31 @@ Some words about target assignment for Actions:
     *Body:* An equal amount of CARRY, WORK & MOVE parts. At least two of each and currently limited to up to 6 of each part.
 
     *Spawning:*
-      * The total amount is limited to three times the number settle flags (grey) in the game.  
-      * Will not spawn if available energy (Spawn + Extensions) is below 75% or Controller Level below 4.
+      * The total amount is limited to three times the number of settle flags (grey) in the game.  
+      * Will not spawn if available energy (Spawn + Extensions) is below 75% or controller level below 4.
 
   * __Behaviour__
 
     The creep will move to the room with the settle flag and behave like a normal worker. Removes the settle flag once the first spawn is constructed. 
 
 # 4. Melee
-*// TODO*  
+
+  The melee is a tough short range soldier. 
+
+  * __Setup__
+
+    *Body:* 2 TOUGH, 1 ATTACK, 3 MOVE and multiplications of this mixture, currently up to 3 multiplications. 
+
+    *Spawning:*
+      * The total amount is limited to the number of defense flags (yellow) in the game.  
+      * Will not spawn if available energy (Spawn + Extensions) is below 80% or controller level below 2.
+
+  * __Behaviour__
+
+    If the melee creep is in one of your rooms and there are enemy creeps it will start *defending* (approach enemy and attack, but will not leave ramparts once entered).  
+    If there are destroy (orange) or invade (red) flags in the game it will start *invading* (destroy flagged structure / clean room).  
+    Otherwise it will move to a nearby defense flag and start *guarding* (wait for enemies). 
+
 # 5. Ranger
 *// TODO*  
 # 6. Healer
