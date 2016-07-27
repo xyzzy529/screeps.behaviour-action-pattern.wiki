@@ -9,7 +9,8 @@ Wiki V1 still under construction:
   - [x] Melee  
   - [x] Ranger  
   - [x] Healer
-- [ ] Actions  3.1. Building  
+- [ ] Actions 
+  - [ ] Building  
   - [ ] Claiming  
   - [ ] Defending  
   - [ ] Feeding  
