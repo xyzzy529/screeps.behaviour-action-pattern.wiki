@@ -6,7 +6,7 @@ After playing the tutorial and doing the first steps on my own, I thought of a b
 The whole project is completely unfinished and may also be unstable (while on the other hand my rooms are running on it). 
 Feel free to get your own fork or use parts of the code, but always at your own risk.
 
-This is a game. A hobby. I am doing this for fun. I don't feel responsible for anything this code does with your game neither do I feel any responsibility to advance further with the development - if I go on with the development it will be just for fun! (while on the other hand I don't think about quitting the development!) 
+This is a game. A hobby. I am doing this for fun. I don't feel responsible for anything this code does with your game neither do I feel any responsibility to advance further with the development - if I go on with the development it will be just for fun! (while on the other hand I don't think about quitting development!) 
 
 There are large gaps which still need to be filled.  
 A lot of structure types are not yet utilized and still some actions and creep types are missing. 
