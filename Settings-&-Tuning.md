@@ -30,4 +30,44 @@ Global Parameters can be found in file *global.js*.
 
 # 2. How to adjust Population?
 
+Population, the amount of each creep type present, is controlled by adjusting spawning rules.  
+Spawning rules are defined in the Setup files for each creep type. 
 
+The spawn will always try to build as many and as big creeps as possible. Thus each *Setup* contains limitations how big or how many creeps it is allowed to produce. 
+Those limits may get exceeded: If the current value is below a threshold it will be assumed to be valid to produce, but the new creep may finally exceed the threshold.  
+
+A regular probe of the spawn will occur every 10 loops. It will then check if it's possible to produce a new creep using this order:   
+1. Worker  
+2. Claimer  
+3. Pioneer  
+4. Melee  
+5. Ranger  
+6. Healer  
+ 
+The spawn will probe isValidSetup for each type to determine, if a creep of this type should be build.  
+
+There are 2 options to modify spawning rates: 
+1. overriding *isValidSetup* in the creep types Setup file to define a completely custom rule
+2. adjusting some certain other values which will be combined using the standard *isValidSetup*
+
+For option 1 it's quite simple. Return true when a creep should be built.  
+For option 2 I'm going to describe the parameters.  
+
+__Parameters to adjust spawning rates__  
+* Setup.globalMeasurement  
+  This boolean value defines, if comparisons with the existing population should be made room wide or globally. e.g. maxCount may define the maximum amount of creeps in the room or globally existing.
+
+* Setup.minControllerLevel  
+  Defines the minimum level the room controller must have to allow spawning of the creep type. 
+
+* Setup.minAbsEnergyAvailable  
+  The minimal absolute amount of energy that must be available (contained in spawn or extensions) to allow spawning. May also be used to set/raise min. multiplicator level for part counts. 
+
+* Setup.minEnergyAvailable(spawn)  
+  The minimal relative amount of energy that must be available (contained in spawn or extensions) to allow spawning. A number between 0 and 1. 0 = empty/allow always, 1 = 100%/only when full
+
+* Setup.maxCount(spawn)  
+  The maximal amount of creeps of that type, which is allowed at a time. May refer to room or game population (Setup.globalMeasurement). 
+
+* Setup.maxWeight(spawn)  
+  Population is not only profiled using creep counts, but also using their weight, which is their price of energy. This function defines the maximal sum of weight from all creeps of that type, which is allowed at a time. May refer to room or game population (Setup.globalMeasurement). 
