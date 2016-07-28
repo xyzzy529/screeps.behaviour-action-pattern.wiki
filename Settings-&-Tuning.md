@@ -30,6 +30,9 @@ Global Parameters can be found in file *global.js*.
 * HIVE_ENERGY_URGENT  
   Relative amount of energy in spawn & extensions. If the available energy goes below this limit, withdawing energy will be preferred over harvesting (for new assignments only) and more creeps are allowed for feeding. 
 
+* TOWER_REPAIR_LIMITS  
+  Mapping between room controller level (RCL) and a max limit for towers to repair structures (e.g. walls can be repaired quite high which is not necessary in lower levels)
+
 # 2. How to adjust Population?
 
 Population, the amount of each creep type present, is controlled by adjusting spawning rules.  
