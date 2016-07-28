@@ -27,7 +27,7 @@ Global Parameters can be found in file *global.js*.
 * INTRUDER_REPORT_DELAY  
   Time range (minutes) to collect intruder reports. Will be evaluated using `Game.notify(message, INTRUDER_REPORT_DELAY)`.
 
-* HIVE_ENERGY_URGENT
+* HIVE_ENERGY_URGENT  
   Relative amount of energy in spawn & extensions. If the available energy goes below this limit, withdawing energy will be preferred over harvesting (for new assignments only) and more creeps are allowed for feeding. 
 
 # 2. How to adjust Population?
