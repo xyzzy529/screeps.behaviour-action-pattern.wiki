@@ -43,11 +43,12 @@ Those limits may get exceeded: If the current value is below a threshold it will
 
 A regular probe of the spawn will occur every 10 loops. It will then check if it's possible to produce a new creep using this order:   
  1. Worker  
- 2. Claimer  
- 3. Pioneer  
- 4. Melee  
- 5. Ranger  
- 6. Healer  
+ 2. Melee  
+ 3. Ranger  
+ 4. Healer  
+ 5. Claimer  
+ 6. Pioneer  
+ 7. Privateer  
  
 The spawn will probe Setup.isValidSetup(spawn) for each type to determine, if a creep of this type should be build (where *Setup* is refered to as the creep types Setup object).  
 
