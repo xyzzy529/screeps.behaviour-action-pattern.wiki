@@ -140,8 +140,6 @@ Target assignment will only assign urgent cases with hits below a configurable t
 
 Move to an other room. 
 
-> This Action requires some refactoring. Most behaviours/actions requiring moving to another room don't use this Action and target assignments often can't be done from within this Action. 
-
 # 14. Storing  
 
 Put energy into the storage. 
