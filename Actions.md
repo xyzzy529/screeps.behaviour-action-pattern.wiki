@@ -134,7 +134,7 @@ Target assignment will prefer non-energy resources.
 Repair damaged structures. 
 
 Target assignment will only assign urgent cases with hits below a configurable threshold (`LIMIT_CREEP_REPAIRING = 1000`). 
-> Towers do the common repairing. This creep action is only a fallback or for early stages.
+> Towers do the common repairing beyond LIMIT_CREEP_REPAIRING . This creep action is only a fallback for urgent cases or for early levels.
 
 # 13. Settling  
 
