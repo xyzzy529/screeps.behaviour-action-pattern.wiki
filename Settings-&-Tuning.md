@@ -69,7 +69,8 @@ __Parameters to adjust spawning rates__
   The minimal absolute amount of energy that must be available (contained in spawn or extensions) to allow spawning. May also be used to set/raise min. multiplicator level for part counts. 
 
 * Setup.minEnergyAvailable(spawn)  
-  The minimal relative amount of energy that must be available (contained in spawn or extensions) to allow spawning. A number between 0 and 1. 0 = empty/allow always, 1 = 100%/only when full
+  The minimal relative amount of energy that must be available (contained in spawn or extensions) to allow spawning. A number between 0 and 1.  
+0 = empty/allow always, 1 = 100%/only when full
 
 * Setup.maxCount(spawn)  
   The maximal amount of creeps of that type, which is allowed at a time. May refer to room or game population (Setup.globalMeasurement). 
