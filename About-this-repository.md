@@ -5,7 +5,7 @@ Excerpt from the game portal:
 
 I will not explain the game itself any further - just go there and have your own look at it. 
 
-After playing the tutorial and doing the first steps on my own, I thought of a better approach than the simple fixed role pattern presented in the tutorial - this is a first trial.
+After playing the tutorial and doing the first steps on my own, I thought of a more flexible approach than the simple fixed role pattern presented in the tutorial - this is a first trial.
 
 The whole project is completely unfinished and may also be unstable (while on the other hand my rooms are running on it). 
 Feel free to get your own fork or use parts of the code, but always at your own risk.
