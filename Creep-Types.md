@@ -1,4 +1,4 @@
-The list of creep types reflects only the current state of development and is not complete. On the other hand it's also a matter of taste, valuation, experience or opinion which and how or how many different creep types are needed. So this list may never be complete (or you may want to add your own types). 
+The list of creep types reflects only the current state of development and is not complete. On the other hand it's also a matter of strategy, taste, valuation, experience or opinion which and how or how many different creep types are needed. So this list may never be complete (or you may want to add your own types). 
 
 **Contents:**  
 [1. Worker](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#1-worker)  
