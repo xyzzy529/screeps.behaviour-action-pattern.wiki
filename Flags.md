@@ -22,16 +22,20 @@ Sends pioneers to a room which will behave like workers.
 
 * __yellow / yellow = defense flag__  
 The defense flag is a base camp for combat creeps. As long as there is no act of war they will go there to guard the room.  
-Each defense flag will increase the total number of spawning combat creeps (melee, ranger or healer).  
-_For exact spawning rates, please have a look at the creeps setup files._  
+Each defense flag will increase the total number of spawning combat creeps (melee, ranger or healer). _For exact spawning rates, please have a look at the creeps setup files._  
 Creeps at the defense flag will start _guarding_, that means they are waiting for incoming enemy creeps to attack them.  
 Combat creeps will leave their defense flag, when an invade or destroy flag has been set.
 
-* __red / red = invade flag__
+* __red / red = invade flag__  
+Place an invade flag in a room where enemies are. This flag will cause ALL your combat creeps (currently except the healer - to be fixed...) to move into that room and destroy any enemy creeps and structures. _(Neutral structures, like walls, roads etc. will not be destroyed. Instead, use destroy flags to destroy them.)_
 
-* __red / green = invade.exploit flag__
+* __red / green = invade.exploit flag__  
+Invade.exploit flags are made to increase your energy income. Place it in nearby neutral or reserved rooms.  
+Each invade.exploit flag will increase the production of privateer creeps (currently up to 3000 weight per flag).  
+Privateers will harvest the energy source in the marked room and bring that energy to their home room. 
 
-* __orange / orange = destroy flag__
-
+* __orange / orange = destroy flag__  
+Destroy Flags can be used during an invasion to mark preferred targets to be destroyed. ALL combat creeps will get that flag as a target to destroy any structure at that location (if it's not one of your structures).  
+As soon as the structure is destroyed the flag will be removed. 
 
 The dictionary of flag colors and their meaning is implemented in file global.js under `FLAG_COLOR`.
