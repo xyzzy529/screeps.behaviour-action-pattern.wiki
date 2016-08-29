@@ -7,7 +7,8 @@ Welcome to the screeps.behaviour-action-pattern wiki!
 **Reference:**  
 [Creep Types](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types)  
 [Actions](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions)  
-[Settings & Tuning](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Settings-&-Tuning)
+[Settings & Tuning](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Settings-&-Tuning)  
+[Flags](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Flags)
 
 **Contact:**  
 [cyberblast](mailto:git@cyberblast.org?subject=screeps.behaviour-action-pattern)
