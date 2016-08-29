@@ -1,15 +1,27 @@
-Flags are used to manually give special orders. They can have a name as well as up to two colors. You may choose any name or just leave the default name as it is. 
-The program will react to the following flag colors _(primary/secondary)_ : 
+Flags are used to manually give special orders.  
+They can have a name as well as up to two colors. You may choose any name or just leave the default name as it is. The program will only react to the color of the flags. 
 
-* __green / green = idle flag__
+* __green / green = idle flag__  
+The idle flag should be placed in each of your own rooms. In case there is nothing to do (e.g. all sources depleted and waiting for restoring), your creeps will move to the idle flag.  
+Also, when there is no path available to a target (e.g. a crowded source), that creep will make a step towards the idle flag. Otherwise other creeps will be unable to LEAVE that crowded place. This way everything will keep moving and stay mobile. 
 
-* __white / white = claim flag__
+* __white / white = claim flag__  
+Used to mark a room as your desire.  
+Each placed claim flag will increase the maximum number of producable claimer creeps by one. A claimer creep will enter the marked room and try to claim or reserve the controller. It that controller is owned by an other player, the claimer will try to attack the controller, but it will require at least 5 claim parts to do so ([attackController(target)](http://support.screeps.com/hc/en-us/articles/203013212-Creep#attackController)).  
+Once claimed, the claim flag will be exchanged with a claim.spawn flag to build the first spawn at that location, as well as all invade.exploit flags will be removed (from that room).  
+Think about where to place the claim flag exactly, as that location will be the location of the first spawn in the room. 
 
-* __white / green = claim.spawn flag__
+* __white / green = claim.spawn flag__  
+The claim.spawn flag shoould not be set manually, but will be set automatically once a room got claimed using a white claim flag.  
+Each claim.spawn flag will allow the spawns to build up to 5 pioneers. They will be sent to the claim.spawn flag to build the first spawn at that location. Once the spawn is build the pioneers will stay in that room and behave like common workers to speed up creation of first roads etc.  
+_Further structures except the first spawn will need to be set manually!_
 
-* __white / red = claim.pioneer flag__
+* __white / red = claim.pioneer flag__  
+Each claim.spawn flag will allow the spawns to build up to 2 additional pioneers.  
+Sends pioneers to a room which will behave like workers.  
 
-* __yellow / yellow = defense flag__
+* __yellow / yellow = defense flag__  
+
 
 * __red / red = invade flag__
 
