@@ -21,7 +21,11 @@ Each claim.spawn flag will allow the spawns to build up to 2 additional pioneers
 Sends pioneers to a room which will behave like workers.  
 
 * __yellow / yellow = defense flag__  
-
+The defense flag is a base camp for combat creeps. As long as there is no act of war they will go there to guard the room.  
+Each defense flag will increase the total number of spawning combat creeps (melee, ranger or healer).  
+_For exact spawning rates, please have a look at the creeps setup files._  
+Creeps at the defense flag will start _guarding_, that means they are waiting for incoming enemy creeps to attack them.  
+Combat creeps will leave their defense flag, when an invade or destroy flag has been set.
 
 * __red / red = invade flag__
 
