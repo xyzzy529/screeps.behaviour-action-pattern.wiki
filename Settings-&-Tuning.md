@@ -15,23 +15,41 @@ Global Parameters can be found in file *global.js*.
 * DEBUG  
   Logs more details to console
 
-* LIMIT_CREEP_REPAIRING  
+* LIMIT_URGENT_REPAIRING  
   Structures whose hits go below this value are treated as urgent repair, which will allow creeps to repair them (not only towers). 
 
 * LIMIT_STORAGE_ENERGY  
   Max amount of energy in storage
 
 * TIME_REPORT  
-  Loops between room reports. Will be evaluated using `Game.time % TIME_REPORT == 0`.
-
-* INTRUDER_REPORT_DELAY  
-  Time range (minutes) to collect intruder reports. Will be evaluated using `Game.notify(message, INTRUDER_REPORT_DELAY)`.
+  Loops between room reports. 
 
 * HIVE_ENERGY_URGENT  
   Relative amount of energy in spawn & extensions. If the available energy goes below this limit, withdawing energy will be preferred over harvesting (for new assignments only) and more creeps are allowed for feeding. 
 
 * TOWER_REPAIR_LIMITS  
   Mapping between room controller level (RCL) and a max limit for towers to repair structures (e.g. walls can be repaired quite high which is not necessary in lower levels)
+
+* TIME_ZONE  
+  Times in notifications use server time. To display local time, a timeshift is required. This is the zone offset in hours (-12 through +12) from UTC.
+
+* USE_SUMMERTIME  
+  Boolean to define if you also want to calculate your local time regarding summertime. Please change isSummerTime in global.js to define the timerange when it is summertime in your zone. 
+
+* SPAWN_INTERVAL  
+  Loops between regular spawn probe
+
+* MEMORY_RESYNC_INTERVAL  
+  Interval to reload spawns & towers present in a room (will be cached)
+
+* GAP_REPAIR_DECAYABLE  
+  Defines the missing hit points required before decaying structures get repaired
+
+* REPORT_MAX_LENGTH  
+  Max length (in characters) of a message to be send via notify. Statistic reports use this to truncate messages. 
+
+* REPORTS_PER_LOOP  
+  Maximum amount of statistic notifications per loop. Messages will get cached until finally sent. 
 
 # 2. How to adjust Population?
 
