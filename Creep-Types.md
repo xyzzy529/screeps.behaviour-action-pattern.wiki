@@ -61,7 +61,7 @@ The list of creep types reflects only the current state of development and is no
         * Building
         * Storing
         * Upgrading
-        * Idle
+        * Idle  
 
     > To differenciate beyond the flat list of priorities, each Action has its own limitations when it is valid.  
     > e.g. storing is only valid when there is at least one creep already upgrading etc.
@@ -72,7 +72,7 @@ The list of creep types reflects only the current state of development and is no
 
   * __Setup__
 
-    *Body:* 2 TOUGH, 1 ATTACK, 3 MOVE and multiplications of this mixture, currently up to 3 multiplications. 
+    *Body:* 2 TOUGH, 1 ATTACK, 3 MOVE and multiplications of this mixture, currently up to 4 multiplications. 
 
     *Spawning:*
       * The total amount is limited to the number of defense flags (yellow) in the game.  
@@ -90,15 +90,16 @@ The list of creep types reflects only the current state of development and is no
 
   * __Setup__
 
-    *Body:* An equal amount of RANGED_ATTACK & MOVE, currently limited to up to 2 parts each.
+    *Body:* An equal amount of RANGED_ATTACK & MOVE, currently limited to up to 5 parts each.
 
     *Spawning:*
       * The total amount is limited to the number of defense flags (yellow) in the game.  
-      * Will not spawn if available energy (spawn + extensions) is below 80% or controller level below 3.
+      * Will not spawn if available energy (spawn + extensions) is below 80% or controller level below 5.
 
   * __Behaviour__
 
     If the ranger creep is in one of your rooms and there are enemy creeps it will start *defending* (approach enemy and attack, but will not enter ramparts and try to stay at a range of 3 fields to the enemy).  
+    If there are destroy (orange) or invade (red) flags in the game it will start *invading* (destroy flagged structure / clean room).  
     Otherwise it will move to a nearby defense flag and start *guarding* (wait for enemies). 
 
 # 4. Healer
@@ -111,12 +112,11 @@ The list of creep types reflects only the current state of development and is no
 
     *Spawning:*
       * The total amount is limited to the number of defense flags (yellow) in the game.  
-      * Will not spawn if available energy (spawn + extensions) is below 80% or controller level below 5.
+      * Will not spawn if available energy (spawn + extensions) is below 80% or controller level below 7.
 
   * __Behaviour__
 
-    If the healer creep is in one of your rooms and there are enemy creeps it will start *healing* (cure wounded or approach friendly creeps).  
-    If there are destroy (orange) or invade (red) flags in the game it will start *settling* to support attacking creeps.  
+    If the healer creep is in one of your rooms and there are enemy creeps it will start *healing* (cure wounded or approach friendly creeps).   
     Otherwise it will move to a nearby defense flag and start *guarding* (wait for enemies). 
 
 # 5. Claimer
@@ -129,7 +129,7 @@ The list of creep types reflects only the current state of development and is no
 
     *Spawning:*
       * The total amount is limited to the number of claim flags (white) in the game.  
-      * Will not spawn if available energy (spawn + extensions) is below 90% or controller level below 4.
+      * Will not spawn if available energy (spawn + extensions) is below 75% or controller level below 3.
 
   * __Behaviour__
 
@@ -137,15 +137,15 @@ The list of creep types reflects only the current state of development and is no
 
 # 6. Pioneer
 
-  The pioneer is a worker with a different behaviour and other spawning rules. It is used to set up the first structures in newly claimed rooms. 
+  The pioneer is a worker with a different behaviour and other spawning rules. It is used to set up the first structures in newly claimed rooms. Or build structures in neutral rooms.
 
   * __Setup__
 
     *Body:* An equal amount of CARRY, WORK & MOVE parts. At least two of each and currently limited to up to 6 of each part.
 
     *Spawning:*
-      * The total amount is limited to three times the number of claim.spawn flags (white/green) in the game.  
-      * Will not spawn if available energy (spawn + extensions) is below 75% or controller level below 4.
+      * The total amount is limited to four times the number of claim.spawn flags (white/green) in the game plus the number of claim.pioneer flags (white/red).  
+      * Will not spawn if available energy (spawn + extensions) is below 75% or controller level below 3.
 
   * __Behaviour__
 
@@ -153,18 +153,18 @@ The list of creep types reflects only the current state of development and is no
 
 # 7. Privateer
 
-  The privateer is used to draw energy from nearby neutral rooms and increase controller upgrade.
+  The privateer is used to draw energy from nearby neutral rooms and bring it to its home room (behaving like a worker).
 
   * __Setup__
 
     *Body:* An equal amount of CARRY, WORK & MOVE parts. At least two of each and currently limited to up to 6 of each part.
 
     *Spawning:*
-      * The total amount is limited to five times the number of invade.exploit flags (gred/green) in the game.  
-      * Will not spawn if available energy (spawn + extensions) is below 80% or controller level below 4.
+      * The total amount is limited by weight, which is equal to the energy sum of energy used to produce the creeps. Tha maximum weight is 3000 * the number of invade.exploit flags (gred/green) in the game.  
+      * Will not spawn if available energy (spawn + extensions) is below 80% or controller level below 3.
 
   * __Behaviour__
 
-    The creep will move to the room with the exploit flag and pickup or harvest resources. It will use the energy to upgrade its home controller. 
+    The creep will move to the room with the exploit flag and pickup or harvest resources. It will bring that energy to its home room and use it like a worker. 
 
 Next Page: [Actions](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions)
