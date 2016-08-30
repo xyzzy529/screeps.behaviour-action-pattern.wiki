@@ -4,7 +4,7 @@
 
 # 1. Global Parameters
 
-Global Parameters can be found in file *global.js*.  
+Global Parameters can be found in file *parameter.js*.  
 
 * CHATTY  
   Creeps will say their current Action
