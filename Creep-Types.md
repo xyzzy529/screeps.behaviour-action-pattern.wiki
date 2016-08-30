@@ -21,8 +21,8 @@ The list of creep types reflects only the current state of development and is no
       * The total amount is limited to a count wich is calculated considering the number of sources and their "accessible fields", which is the number of walkable fields next to a source.   
         Max count formula: `(spawn.room.sourceAccessibleFields * 1.2) + (spawn.room.sources.length * 2)` 
       * The total weight (energy cost of all workers in the room) is also limited considering the amount of sources.  
-        Max weight formula: `spawn.room.sources.length * 3000`
-      * Will not spawn if available energy (spawn + extensions) is below 50%
+        Max weight formula: `spawn.room.sources.length * 3600`
+      * Will not spawn if available energy (spawn + extensions) is below 30%
 
   * __Behaviour__
 
@@ -32,6 +32,8 @@ The list of creep types reflects only the current state of development and is no
     Action priorization depends on 2 questions:
     * Does the creep carry any energy?
     * Are there any enemy creeps in the same room  
+
+    Also, withdrawing will be preferred over harvesting, when total available energy falls below a configurable level (HIVE_ENERGY_URGENT by default 0.4 = 40%).
 
     __Action priority__
       * _Carrying no energy & no enemy creeps present_
@@ -48,12 +50,13 @@ The list of creep types reflects only the current state of development and is no
         * Feeding
         * Repairing (urgents)
         * Building
+        * Fueling
         * Storing
         * Upgrading
         * Idle
       * _Carrying some energy & enemy creeps present_
-        * Feeding
         * Fueling
+        * Feeding
         * Repairing (urgents)
         * Building
         * Storing
