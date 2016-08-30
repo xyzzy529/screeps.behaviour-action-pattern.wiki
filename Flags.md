@@ -12,7 +12,7 @@ Once claimed, the claim flag will be exchanged with a claim.spawn flag to build 
 Think about where to place the claim flag exactly, as that location will be the location of the first spawn in the room. 
 
 * __white / green = claim.spawn flag__  
-The claim.spawn flag shoould not be set manually, but will be set automatically once a room got claimed using a white claim flag.  
+The claim.spawn flag shouldn't be set manually, but will be set automatically once a room got claimed using a white claim flag.  
 Each claim.spawn flag will allow the spawns to build up to 5 pioneers. They will be sent to the claim.spawn flag to build the first spawn at that location. Once the spawn is build the pioneers will stay in that room and behave like common workers to speed up creation of first roads etc.  
 _Further structures except the first spawn will need to be set manually!_
 
