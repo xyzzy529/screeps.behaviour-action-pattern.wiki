@@ -9,26 +9,70 @@ Global Parameters can be found in file *parameter.js*.
 * CHATTY  
   Creeps will say their current Action
 
+* HONK  
+  When movement is not possible along the predefined path, creeps will wait up to 2 ticks before recalculation.  
+  A symbol will be said by the creep each time this happens (if true). 
+
+* OOPS  
+  When miners don't find a link or container (and there is a hauler around), they will simply drop their energy.  
+  A symbol will be said by the creep each time this happens (if true).    
+
+* SAY_ASSIGNMENT  
+  Creeps will say a symbol, representing the action, every time they get an action assigned. 
+
 * SAY_PUBLIC  
   Creeps talk public
 
 * DEBUG  
   Logs more details to console
 
+* CENSUS_ANNOUNCEMENTS  
+  Logs death and birth to the console.  
+
+* SPAWN_INTERVAL  
+  Loops between regular spawn probe
+
+* MAX_STORAGE_ENERGY  
+  Preferred target amount of energy in storage. The upgraders size will increase to take care of higher levels.
+
+* MIN_STORAGE_ENERGY  
+  Minimal acceptable energy level in storage. This is required for the defense on demand system (spring gun).  
+  
+* MAX_STORAGE_MINERAL  
+  Maximum acceptable level of mineral in storage, which can be harvested in the current room
+
+* MAX_REPAIR_LIMIT  
+  Mapping between room controller level (RCL) and a max limit for towers to repair structures (e.g. walls can be repaired quite high which is not necessary in lower levels)
+
 * LIMIT_URGENT_REPAIRING  
   Structures whose hits go below this value are treated as urgent repair, which will allow creeps to repair them (not only towers). 
 
-* LIMIT_STORAGE_ENERGY  
-  Max amount of energy in storage
+* GAP_REPAIR_DECAYABLE  
+  Defines the missing hit points required before decaying structures get repaired
+
+* MEMORY_RESYNC_INTERVAL  
+  Interval to reload spawns & towers present in a room (will be cached)
 
 * TIME_REPORT  
   Loops between room reports. 
 
-* HIVE_ENERGY_URGENT  
-  Relative amount of energy in spawn & extensions. If the available energy goes below this limit, withdawing energy will be preferred over harvesting (for new assignments only) and more creeps are allowed for feeding. 
+* REPORT_MAX_LENGTH  
+  Max length (in characters) of a message to be send via notify. Statistic reports use this to truncate messages. 
 
-* TOWER_REPAIR_LIMITS  
-  Mapping between room controller level (RCL) and a max limit for towers to repair structures (e.g. walls can be repaired quite high which is not necessary in lower levels)
+* REPORTS_PER_LOOP  
+  Maximum amount of statistic notifications per loop. Messages will get cached until finally sent. 
+
+* ROAD_CONSTRUCTION_ENABLE  
+  Build roads automatically. Tracks creep movement to evaluate good road position. 
+
+* ROAD_CONSTRUCTION_INTERVAL  
+  Time between creep movement data gets evaluated to place new road positions.
+
+* ROAD_CONSTRUCTION_MIN_DEVIATION  
+  Minimal deviation from average amount of creep tracks per room-position (calculated per room), to allow a road to be build.
+
+* ROAD_CONSTRUCTION_ABS_MIN  
+  Minimal absolute amount of tracks per room-position, to allow a road to be build.
 
 * TIME_ZONE  
   Times in notifications use server time. To display local time, a timeshift is required. This is the zone offset in hours (-12 through +12) from UTC.
@@ -36,20 +80,24 @@ Global Parameters can be found in file *parameter.js*.
 * USE_SUMMERTIME  
   Boolean to define if you also want to calculate your local time regarding summertime. Please change isSummerTime in global.js to define the timerange when it is summertime in your zone. 
 
-* SPAWN_INTERVAL  
-  Loops between regular spawn probe
+* SPAWN_DEFENSE_ON_ATTACK  
+  Room spawns defensive creeps, when an invader enters the room
 
-* MEMORY_RESYNC_INTERVAL  
-  Interval to reload spawns & towers present in a room (will be cached)
+* MANAGED_CONTAINER_TRIGGER  
+  A container placed near to a controller as well as near to a source needs some special treatment. It should never get full (problem for the miner) and never get empty (problem for the upgrader).  
+  This value defines the relative amount (from top or bottom), when it gets filled/emptied. 
 
-* GAP_REPAIR_DECAYABLE  
-  Defines the missing hit points required before decaying structures get repaired
+* ROUTE_PRECALCULATION  
+  Evaluate room exits and ownership before each path calculation across rooms. Calculate the best room-route based on these informations. Limit pathfinding to those rooms. 
 
-* REPORT_MAX_LENGTH  
-  Max length (in characters) of a message to be send via notify. Statistic reports use this to truncate messages. 
+* NOTIFICATE_INVADER  
+  Log information about NPC invaders
 
-* REPORTS_PER_LOOP  
-  Maximum amount of statistic notifications per loop. Messages will get cached until finally sent. 
+* COMBAT_CREEPS_RESPECT_RAMPARTS  
+  Don't let your own defense creeps move through your own ramparts. Melee creeps will enter the rampart, but not leave. Ranger will not enter it. 
+
+* PLAYER_WHITELIST  
+  List of friendly players. Will not get attacked when moving into owned rooms. 
 
 # 2. How to adjust Population?
 
@@ -60,13 +108,16 @@ The spawn will always try to build as many and as big creeps as possible. Thus e
 Those limits may get exceeded: If the current value is below a threshold it will be assumed to be valid to produce, but the new creep may finally exceed the threshold.  
 
 A regular probe of the spawn will occur every 10 loops. It will then check if it's possible to produce a new creep using this order:   
- 1. Worker  
- 2. Melee  
- 3. Ranger  
- 4. Healer  
- 5. Claimer  
- 6. Pioneer  
- 7. Privateer  
+ 1. Miner  
+ 2. Worker  
+ 3. Hauler  
+ 4. Upgrader  
+ 5. Melee  
+ 6. Ranger  
+ 7. Healer  
+ 8. Pioneer  
+ 9. Privateer  
+ 10. Claimer  
  
 The spawn will probe Setup.isValidSetup(spawn) for each type to determine, if a creep of this type should be build (where *Setup* is refered to as the creep types Setup object).  
 
@@ -78,6 +129,9 @@ For option 1 it's quite simple. Return true when a creep should be built.
 For option 2 I'm going to describe the parameters.  
 
 __Parameters to adjust spawning rates__  
+
+> Does not reflect the current state of implementation, but most parameters can still be found and still have the same meaning. 
+
 * Setup.globalMeasurement  
   This boolean value defines, if comparisons with the existing population should be made room wide or globally. e.g. maxCount may define the maximum amount of creeps in the room or globally existing.
 
