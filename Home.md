@@ -11,6 +11,5 @@ Welcome to the screeps.behaviour-action-pattern wiki!
 [Flags](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Flags)
 
 **Contact:**  
-About OCS  
-[OCS@Slack](https://screeps.slack.com/messages/ocs)  
+[Open Collaboration Society](https://github.com/ScreepsGamers/screeps.behaviour-action-pattern/wiki/Open-Collaboration-Society-%5BOCS%5D)  
 [cyberblast](mailto:git@cyberblast.org?subject=screeps.behaviour-action-pattern)
