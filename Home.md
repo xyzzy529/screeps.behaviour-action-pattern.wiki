@@ -10,7 +10,7 @@ Welcome to the screeps.behaviour-action-pattern wiki!
 [Settings & Tuning](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Settings-&-Tuning)  
 [Flags](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Flags)
 
-[Guide](https://github.com/ScreepsGamers/screeps.behaviour-action-pattern/wiki/How-to-Use-This-Code-(Guide))
+[Guide (Work in Progress)](https://github.com/ScreepsGamers/screeps.behaviour-action-pattern/wiki/How-to-Use-This-Code-(Guide))
 
 **Contact:**  
 [Open Collaboration Society](https://github.com/ScreepsGamers/screeps.behaviour-action-pattern/wiki/Open-Collaboration-Society-%5BOCS%5D)  
