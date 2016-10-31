@@ -1,1 +1,17 @@
-This is a work in progress guide on how to use this repository from RCL 1. Feel free to contribute from your own experience.
+This is a work in progress guide on how to use this repository from RCL 1. Feel free to contribute from your own experience. Keep in mind that how you play greatly depends on your own playstyle.
+
+## RCL 1
+- Just let it spawn workers to upgrade to RCL 2.
+
+## RCL 2
+- Create construction orders for your first extensions.
+- It may also be a good idea to put down an energy container next to your Room Controller now, though it's not vital.
+
+## RCL 3
+- Build your first tower
+- Build more extensions
+- Begin building walls and ramparts if you haven't already, your tower will repair them up to 2000 with the default settings as of writing.
+- If you didn't do it at RCL 2, build a container next to your room controller
+- If you are higher than GCL 1, it may be a good time to begin thinking about sending out a claimer to claim another room.
+
+## RCL 4
