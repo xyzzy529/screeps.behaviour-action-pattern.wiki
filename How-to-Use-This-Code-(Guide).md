@@ -13,5 +13,6 @@ This is a work in progress guide on how to use this repository from RCL 1. Feel 
 - Begin building walls and ramparts if you haven't already, your tower will repair them up to 2000 with the default settings as of writing.
 - If you didn't do it at RCL 2, build a container next to your room controller
 - If you are higher than GCL 1, it may be a good time to begin thinking about sending out a claimer to claim another room.
+- Consider turning on automatic road construction in the settings.
 
 ## RCL 4
