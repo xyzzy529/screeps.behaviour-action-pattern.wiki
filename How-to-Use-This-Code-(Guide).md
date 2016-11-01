@@ -18,3 +18,9 @@ This is a work in progress guide on how to use this repository from RCL 1. Feel 
 ## RCL 4
 - Build more extensions.
 - Build a storage container. (Somewhere near your spawn/extensions depending on how you have your room set up.)
+- Consider sending privateers to a nearby room with an exploitation flag in that room to harvest some energy.
+
+## RCL 5
+- Build more extensions.
+- Build your second tower.
+- Build a link near the farthest energy node and another link near your storage.
