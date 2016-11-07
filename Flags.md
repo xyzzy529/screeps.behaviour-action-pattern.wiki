@@ -22,6 +22,10 @@ Combat creeps will leave their defense flag, when an invade or destroy flag has 
 Destroy Flags can be used during an invasion to mark preferred targets to be destroyed. ALL combat creeps will get that flag as a target to destroy any structure at that location (if it's not one of your structures).  
 As soon as the structure is destroyed the flag will be removed. 
 
+* __orange / yellow = dismantle flag__  
+Dismantle flags can be used during an invasion to mark preferred targets to be dismantled. 
+As soon as the structure is destroyed the flag will be removed. 
+
 * __white / white = claim flag__  
 Used to mark a room as your desire.  
 Each placed claim flag will increase the maximum number of producable claimer creeps by one. A claimer creep will enter the marked room and try to claim or reserve the controller. It that controller is owned by an other player, the claimer will try to attack the controller, but it will require at least 5 claim parts to do so ([attackController(target)](http://support.screeps.com/hc/en-us/articles/203013212-Creep#attackController)).  
