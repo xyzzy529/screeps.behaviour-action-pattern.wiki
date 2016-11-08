@@ -23,8 +23,9 @@ Destroy Flags can be used during an invasion to mark preferred targets to be des
 As soon as the structure is destroyed the flag will be removed. 
 
 * __orange / yellow = dismantle flag__  
-Dismantle flags can be used during an invasion to mark preferred targets to be dismantled. 
-As soon as the structure is destroyed the flag will be removed. 
+Dismantle flags can be used to make targets to be dismantled.
+For instance, unnecessary or unwanted roads left by the previous owner of a room that's now exploited.
+As soon as the structure is dismantled the flag will be removed.
 
 * __white / white = claim flag__  
 Used to mark a room as your desire.  
