@@ -1,4 +1,4 @@
-It is possible to have you own custom changes without touching the original files.  
+It is possible to have your own custom changes to the code without touching the original files.  
 Let's take a common case and assume you want to make individual changes on the parameter file. 
 
 ## Option 1: Full file override 
