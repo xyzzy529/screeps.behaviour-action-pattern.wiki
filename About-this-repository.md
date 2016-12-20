@@ -1,4 +1,4 @@
-[This repository](https://github.com/cyberblast/screeps.behaviour-action-pattern) contains code for [Screeps](https://screeps.com/), a game where you have to develop code to control "creeps", to manage your colony and handle player interaction. 
+[This public repository](https://github.com/cyberblast/screeps.behaviour-action-pattern) contains code for [Screeps](https://screeps.com/), a game where you have to develop code to control "creeps", to manage your colony and handle player interaction. 
 
 Excerpt from the game portal:
 > Screeps is about scripting your creeps. No point’n’clicking any longer! You write real JavaScript which controls your units autonomously. Any time, everywhere, even while you are offline.
@@ -25,4 +25,4 @@ Have a good time!
 [cyberblast](mailto:git@cyberblast.org?subject=screeps.behaviour-action-pattern)  
 2016 July
 
-Next Page: [Description & General Principle](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Description-&-General-Principle)
+Next Page: [Description & General Principle](./Description-&-General-Principle)
