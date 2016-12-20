@@ -3,27 +3,27 @@ Additionally to the rules described below, most Actions limit target assignments
 The creep will memorize which task and target it got assigned and will commonly resume working on it the next loop.  
 
 **Contents:**  
-[1. Building](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#1-building)  
-[2. Charging](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#1-charging)  
-[3. Claiming](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#3-claiming)  
-[4. Defending](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#4-defending)  
-[5. Dismantling](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#5-dismantling)  
-[6. Feeding](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#6-feeding)  
-[7. Fueling](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#7-fueling)  
-[8. Guarding](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#8-guarding)  
-[9. Harvesting](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#9-harvesting)  
-[10. Healing](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#10-healing)  
-[11. Idle](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#11-idle)  
-[12. Invading](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#12-invading)  
-[13. Picking](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#13-picking)  
-[14. Repairing](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#14-repairing)  
-[15. Reserving](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#15-reserving)  
-[16. Robbing](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#16-robbing)  
-[17. Storing](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#17-storing)  
-[18. Travelling](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#18-travelling)  
-[19. Uncharging](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#19-uncharging)  
-[20. Upgrading](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#20-upgrading)  
-[21. Withdrawing](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions#21-withdrawing)  
+[1. Building](#1-building)  
+[2. Charging](#2-charging)  
+[3. Claiming](#3-claiming)  
+[4. Defending](#4-defending)  
+[5. Dismantling](#5-dismantling)  
+[6. Feeding](#6-feeding)  
+[7. Fueling](#7-fueling)  
+[8. Guarding](#8-guarding)  
+[9. Harvesting](#9-harvesting)  
+[10. Healing](#10-healing)  
+[11. Idle](#11-idle)  
+[12. Invading](#12-invading)  
+[13. Picking](#13-picking)  
+[14. Repairing](#14-repairing)  
+[15. Reserving](#15-reserving)  
+[16. Robbing](#16-robbing)  
+[17. Storing](#17-storing)  
+[18. Travelling](#18-travelling)  
+[19. Uncharging](#19-uncharging)  
+[20. Upgrading](#20-upgrading)  
+[21. Withdrawing](#21-withdrawing)  
 
 
 # 1. Building  
@@ -42,7 +42,7 @@ Taking over an other controller to control another room.
 
 Initialized by placing a claim flag (white) into the desired room.  
 The creep will move to the room with the claim flag. 
-If the controller is already owned be an other player it will attack the controller.  
+If the controller is already owned by another player it will attack the controller.  
 If the global control level (GCL) is insufficient the creep will reserve the controller, otherwise claim it. 
 
 Once the controller is claimed, the claim flag will be replaced with an settle flag to call pioneers. 
@@ -113,7 +113,7 @@ Heal injured creeps.
 
 Move to assigned target creep. If the target is wounded & adjacent it will be healed. Otherwise, if its within 3 fields range a ranged heal will be executed.  
 
-Target assignment will assign the creep with highest diffenerce to its max Hits.  
+Target assignment will assign the creep with highest difference to its max Hits.  
 If there is no wounded creep a melee gets assigned, otherwise a ranger or finally any owned creep.
 
 # 11. Idle  
@@ -173,7 +173,7 @@ Is only possible, when there is at least one creep upgrading and the amount of e
 
 # 18. Travelling  
 
-Move to an other room. 
+Move to another room. 
 
 # 19. Uncharging  
 
@@ -189,4 +189,4 @@ Draw energy out of the storage.
 
 Only allowed, when available energy (spawn + extensions) is below 100% or total missing energy in towers sums up to at least 500. 
 
-Next Page: [Settings & Tuning](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Settings-&-Tuning)
+Next Page: [Settings & Tuning](./Settings-&-Tuning)
