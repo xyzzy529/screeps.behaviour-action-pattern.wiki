@@ -1,6 +1,6 @@
 **Contents:**  
-[1. Global Parameters](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Settings-&-Tuning#1-global-parameters)  
-[2. How to adjust Population?](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Settings-&-Tuning#2-how-to-adjust-population)
+[1. Global Parameters](#1-global-parameters)  
+[2. How to adjust Population?](#2-how-to-adjust-population)
 
 # 1. Global Parameters
 
@@ -119,7 +119,7 @@ A regular probe of the spawn will occur every 10 loops. It will then check if it
  9. Privateer  
  10. Claimer  
  
-The spawn will probe Setup.isValidSetup(spawn) for each type to determine, if a creep of this type should be build (where *Setup* is refered to as the creep types Setup object).  
+The spawn will probe Setup.isValidSetup(spawn) for each type to determine, if a creep of this type should be build (where *Setup* is referred to as the creep types Setup object).  
 
 There are 2 options to modify spawning rates:  
  1. overriding *isValidSetup* in the creep types Setup file to define a completely custom rule  
@@ -151,4 +151,4 @@ __Parameters to adjust spawning rates__
 * Setup.maxWeight(spawn)  
   Population is not only profiled using creep counts, but also using their weight, which is their price of energy. This function defines the maximal sum of weight from all creeps of that type, which is allowed at a time. May refer to room or game population (Setup.globalMeasurement). 
 
-Back to [Wiki Home](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki)
+Back to [Wiki Home](../)
