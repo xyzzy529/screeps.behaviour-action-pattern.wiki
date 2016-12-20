@@ -15,7 +15,7 @@ If you push commits to the repository your `custom.*` files will be ignored.
 
 The problem with full file overrides is you always have to copy the whole file, even if you only want to change a little piece of it. Even worse, when there is an update on the common file you need to manually update your custom file. 
 
-To provide a finer solution for this, you can also create a partial override containing only the difference to the common file. This works only on properties of the returned module object, this can functions or values. 
+To provide a finer solution for this, you can also create a partial override containing only the difference to the common file. This works only on properties of the returned module object, this can be functions or values. 
 
 Lets take our parameter file sample. Lets say you only want to change one property (like `CENSUS_ANNOUNCEMENTS = false` to give some peace to the console). 
 
