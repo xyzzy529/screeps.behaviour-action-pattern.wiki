@@ -11,4 +11,4 @@ In other words: *Behaviour* defines which *Action* has to be done, respecting th
 > 
 > __*Action*__ describes a certain order or task a single creep is currently working at.   
 
-Next Page: [Creep Types](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types)
+Next Page: [Creep Types](./Creep-Types)
