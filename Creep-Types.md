@@ -1,16 +1,16 @@
 The list of creep types reflects only the current state of development and is not complete. On the other hand it's also a matter of strategy, taste, valuation, experience or opinion which and how or how many different creep types are needed. So this list may never be complete (or you may want to add your own types). 
 
 **Contents:**  
-[1. Worker](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#1-worker)  
-[2. Miner](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#2-miner)  
-[3. Hauler](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#3-hauler)  
-[4. Upgrader](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#4-upgrader)  
-[5. Melee](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#5-melee)  
-[6. Ranger](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#6-ranger)  
-[7. Healer](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#7-healer)  
-[8. Claimer](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#8-claimer)  
-[9. Pioneer](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#9-pioneer)  
-[10. Privateer](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Creep-Types#10-privateer)  
+[1. Worker](#1-worker)  
+[2. Miner](#2-miner)  
+[3. Hauler](#3-hauler)  
+[4. Upgrader](#4-upgrader)  
+[5. Melee](#5-melee)  
+[6. Ranger](#6-ranger)  
+[7. Healer](#7-healer)  
+[8. Claimer](#8-claimer)  
+[9. Pioneer](#9-pioneer)  
+[10. Privateer](#10-privateer)  
 
 # 1. Worker
 
@@ -22,14 +22,14 @@ The list of creep types reflects only the current state of development and is no
 
     *Spawning:*
       * Depends on room controller level (RCL) 
-      * limited to 1 when RCL >= 5 (will be supplement by additional specialized units)
+      * limited to 1 when RCL >= 5 (will be supplemented by additional specialized units)
 
   * __Behaviour__
 
     The creep will always check if it has a memorized action and if its target is still valid. Otherwise it will demand a new order.
     To assigning a new action, a certain order of possible actions will be probed and the first valid action will be assigned.
      
-    Action priorization depends on 2 questions:
+    Action prioritization depends on 2 questions:
     * Does the creep carry any energy?
     * Are there any enemy creeps in the same room  
 
@@ -57,7 +57,7 @@ The list of creep types reflects only the current state of development and is no
         * Idle  
       
     
-    > To differenciate beyond the flat list of priorities, each Action has its own limitations when it is valid.  
+    > To differentiate beyond the flat list of priorities, each Action has its own limitations when it is valid.  
     > e.g. storing is only valid when there is at least one creep already upgrading etc.
  
     There are additional rules, adding actions to the top of the list, when they become important/urgent: 
@@ -243,4 +243,4 @@ The list of creep types reflects only the current state of development and is no
     It will bring energy and minerals to its home room and use it like a worker (tries storing & charging first).  
 
 
-Next Page: [Actions](https://github.com/cyberblast/screeps.behaviour-action-pattern/wiki/Actions)
+Next Page: [Actions](./Actions)
