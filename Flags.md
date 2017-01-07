@@ -55,4 +55,4 @@ Use `FlagDir.migrate("type")` to migrate your flags.
 
 * __claim: was `white/*`, is now `green/*`__
 
-Before [PR #438](https://github.com/ScreepsOCS/screeps.behaviour-action-pattern/pull/438) all claim flags were white.
+Before [PR #438](https://github.com/ScreepsOCS/screeps.behaviour-action-pattern/pull/438) all claim flags were white. Since white is the dialog default, in the future white flags may be used to issue commands to a location.
