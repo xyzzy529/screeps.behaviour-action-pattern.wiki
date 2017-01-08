@@ -49,10 +49,6 @@ The dictionary of flag colors and their meaning is implemented in file global.js
 
 ## Flag Migration
 
-Use `FlagDir.migrate("type")` to migrate your flags.
-
-![Video of FlagDir.migrate("claim")](https://cloud.githubusercontent.com/assets/308745/21744834/9b5d1e72-d4d2-11e6-847e-d416d43c9f3f.gif)
-
 * __claim: was `white/*`, is now `green/*`__
 
 Before [PR #438](https://github.com/ScreepsOCS/screeps.behaviour-action-pattern/pull/438) all claim flags were white. Since white is the dialog default, in the future white flags may be used to issue commands to a location.
