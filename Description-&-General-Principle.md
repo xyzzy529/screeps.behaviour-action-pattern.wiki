@@ -11,6 +11,6 @@ In other words: *Behaviour* defines which *Action* has to be done, respecting th
 > 
 > __*Action*__ describes a certain order or immediate goal that a single creep is currently working at.   
 >
-> __*Task*__ is a part of the OCS engine that reacts to flags and changes in the game state.
+> __*Task*__ is a part of the OCS engine that reacts to flags and changes in the game state in order to control structures or to override Actions on a limited basis.
 
 Next Page: [Creep Types](./Creep-Types)
