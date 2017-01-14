@@ -36,6 +36,9 @@ Think about where to place the claim flag exactly, as that location will be the 
 * __green / gray = claim.reserve flag__  
 The marked rooms controller will get reserved. Increases the spawning rate of claimer creeps. 
 
+* __green / brown = claim.mining flag__  
+Miners will be sent to the marked rooms, while haulers will collect the harvested energy and return it to the room that spawns them. Workers will also be spawned to handle construction of roads, containers, etc in the mining rooms. 
+
 * __green / white = claim.spawn flag__  
 The claim.spawn flag shouldn't be set manually, but will be set automatically once a room got claimed using a green / green claim flag.  
 Each claim.spawn flag will allow the spawns to build up to 5 pioneers. They will be sent to the claim.spawn flag to build the first spawn at that location. Once the spawn is build the pioneers will stay in that room and behave like common workers to speed up creation of first roads etc.  
