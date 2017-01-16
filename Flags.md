@@ -29,9 +29,10 @@ As soon as the structure is dismantled the flag will be removed.
 
 * __green / green = claim flag__  
 Used to mark a room as your desire.  
-Each placed claim flag will increase the maximum number of producable claimer creeps by one. A claimer creep will enter the marked room and try to claim or reserve the controller. It that controller is owned by an other player, the claimer will try to attack the controller, but it will require at least 5 claim parts to do so ([attackController(target)](http://support.screeps.com/hc/en-us/articles/203013212-Creep#attackController)).  
-Once claimed, the claim flag will be exchanged with a claim.spawn flag to build the first spawn at that location, as well as all invade.exploit flags will be removed (from that room).  
-Think about where to place the claim flag exactly, as that location will be the location of the first spawn in the room.
+Each placed claim flag will increase the maximum number of producable claimer creeps by one. A claimer creep will enter the marked room and try to claim the controller if un-owned. If that controller is owned by an other player, the claimer will try to attack the controller, but it will require at least 5 claim parts to do so ([attackController(target)]. See below. 
+
+* __green / cyan = attackControler flag__ 
+Send a 5 CLAIM part creep (requires RCL7) to attack the enemy controller, once the controller ticks to zero, the claimer will then claim the room for you. 
 
 * __green / gray = claim.reserve flag__  
 The marked rooms controller will get reserved. Increases the spawning rate of claimer creeps. 
