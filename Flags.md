@@ -31,7 +31,7 @@ As soon as the structure is dismantled the flag will be removed.
 Used to mark a room as your desire.  
 Each placed claim flag will increase the maximum number of producable claimer creeps by one. A claimer creep will enter the marked room and try to claim the controller if un-owned. If that controller is owned by an other player, the claimer will try to attack the controller, but it will require at least 5 claim parts to do so ([attackController(target)]. See below. 
 
-* __green / cyan = attackControler flag__ 
+* __red / cyan = invade.attackControler flag__ 
 Send a 5 CLAIM part creep (requires RCL7) to attack the enemy controller, once the controller ticks to zero, the claimer will then claim the room for you. 
 
 * __green / gray = claim.reserve flag__  
