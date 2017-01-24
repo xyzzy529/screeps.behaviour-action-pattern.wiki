@@ -30,7 +30,7 @@ Standard strategies will be provided for Creeps.
   * `strategy().key` - array containing the client id's in priority order
 
 #### Agent Callbacks
-* `staticCustomStrategy(...key)` - a custom strategy which may not refer to the runtime state
+* `staticCustomStrategy(...key)` - a custom strategy which may not select functions based on the runtime state
 * `customStrategy(...key)` - a custom strategy which will not be cached and may refer to runtime state
 
 #### Client Callbacks
