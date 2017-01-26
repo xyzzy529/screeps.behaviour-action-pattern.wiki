@@ -1,5 +1,3 @@
-**Currently very out of date.**
-
 This is a work in progress guide on how to use this repository from RCL 1. Feel free to contribute from your own experience. Keep in mind that how you play greatly depends on your own play-style.
 
 ## RCL 1
