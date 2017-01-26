@@ -12,6 +12,9 @@ Privateers will harvest the energy source in the marked room and bring that ener
 * __red / yellow = invade.robbing flag__  
 Invade.robbing flags can be used in combination to invade.exploit flags. Privateers will look for foreign structures containing energy or minerals in that room and take it. 
 
+* __red / cyan = invade.attackController flag__  
+Send a 5 CLAIM part creep (requires RCL7) to attack the enemy controller, once the controller ticks to zero, the claimer will then claim the room for you. 
+
 * __yellow / yellow = defense flag__  
 The defense flag is a base camp for combat creeps. As long as there is no act of war they will go there to guard the room.  
 Each defense flag will increase the total number of spawning combat creeps (melee, ranger or healer). _For exact spawning rates, please have a look at the creeps setup files._  
@@ -30,9 +33,6 @@ As soon as the structure is dismantled the flag will be removed.
 * __green / green = claim flag__  
 Used to mark a room as your desire.  
 Each placed claim flag will increase the maximum number of producable claimer creeps by one. A claimer creep will enter the marked room and try to claim the controller if un-owned. If that controller is owned by an other player, the claimer will try to attack the controller, but it will require at least 5 claim parts to do so ([attackController(target)]. See below. 
-
-* __red / cyan = invade.attackController flag__  
-Send a 5 CLAIM part creep (requires RCL7) to attack the enemy controller, once the controller ticks to zero, the claimer will then claim the room for you. 
 
 * __green / gray = claim.reserve flag__  
 The marked rooms controller will get reserved. Increases the spawning rate of claimer creeps. 
