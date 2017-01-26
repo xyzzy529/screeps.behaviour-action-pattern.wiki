@@ -31,7 +31,7 @@ This is a work in progress guide on how to use this repository from RCL 1. Feel 
 - Build more extensions.
 - Build an extractor on your mineral. Build a container within 2 squares. 
 - Build a terminal near your mineral/storage. Check parameter.js and adjust settings for sale/storage amounts for minerals if you like. Your storage can hold 1,000,000 total of any combination of energy and minerals.
-- Build 3 labs if you like. 
+- Build 3 labs if you like. (Not utilised or supported by the code as of 1/25/2017.)
 - You should have privateers going to 2-3 adjacent rooms now if possible.
 
 ## Second Room 
