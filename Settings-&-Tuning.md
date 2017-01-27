@@ -1,6 +1,7 @@
 **Contents:**  
 [1. Global Parameters](#1-global-parameters)  
 [2. How to adjust Population?](#2-how-to-adjust-population)
+[3. Task Settings](
 
 # 1. Global Parameters
 
@@ -150,5 +151,12 @@ __Parameters to adjust spawning rates__
 
 * Setup.maxWeight(spawn)  
   Population is not only profiled using creep counts, but also using their weight, which is their price of energy. This function defines the maximal sum of weight from all creeps of that type, which is allowed at a time. May refer to room or game population (Setup.globalMeasurement). 
+
+# 3. Task Settings
+
+Tasks are objective based systems which attempt to efficiently control the resources used to achieve a goal. Most are controlled by `viral.parameter.js` values, but a few have in-memory settings. Each task has its own documentation:
+
+* [Mining](../Task: Mining)
+
 
 Back to [Wiki Home](../)
