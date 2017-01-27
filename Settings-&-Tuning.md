@@ -1,6 +1,6 @@
 **Contents:**  
 [1. Global Parameters](#1-global-parameters)  
-[2. How to adjust Population?](#2-how-to-adjust-population)
+[2. How to adjust Population?](#2-how-to-adjust-population)  
 [3. Task Settings](#3-task-settings)
 
 # 1. Global Parameters
