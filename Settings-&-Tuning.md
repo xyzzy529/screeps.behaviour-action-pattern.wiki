@@ -127,6 +127,7 @@ There are 2 options to modify spawning rates:
  2. adjusting some certain other values which will be combined using the standard *isValidSetup*  
 
 For option 1 it's quite simple. Return true when a creep should be built.  
+
 For option 2 I'm going to describe the parameters.  
 
 __Parameters to adjust spawning rates__  
