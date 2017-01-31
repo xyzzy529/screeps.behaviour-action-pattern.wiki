@@ -28,7 +28,7 @@ Changes a mining room's carry capacity and echos the current bias. Omit the <cha
 
 * `Task.mining.strategies.hauler.maxWeight(<roomName>, <storageRoomInstance>, <livingHaulerList>)` command
 
-Calculate the total maxWeight budget for a hauler route. <livingHaulerList> is optional and if omitted existingCarry will be 0.
+Calculate the total maxWeight budget for a hauler route. `<livingHaulerList>` is optional and if omitted existingCarry will be 0.
 
 * `Memory.debugTrace.mining=maxWeight` memory command
 
