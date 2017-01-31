@@ -1,16 +1,10 @@
 ## Remote Mining Documentation
 
+### Parameters
+
 * `REMOTE_HAULER_MULTIPLIER` parameter
 
-Max number of haulers spawned per source in a remote mining room. Default: 1
-
-* `REMOTE_WORKER_MULTIPLIER` parameter
-
-Number of workers spawned per remote mining room. Default: 1
-
-### Feature Branch Documentation
-
-*NOTE:* Using branch feature/remoteHaulerCapacity the parameter `REMOTE_HAULER_MULTIPLIER` may be set very high. Hauler routes will then be calculated based on the estimated mining rate and distance from delivery.
+Absolute maximum number of haulers spawned per source in a remote mining room. This should be increased when you have finished road construction. Hauler routes will then be calculated based on the estimated mining rate and distance from delivery. Default: 1
 
 * `REMOTE_HAULER_REHOME` parameter
 
@@ -18,11 +12,19 @@ May haulers choose a storage room closer than their spawn room for delivery? Def
 
 * `REMOTE_HAULER_MIN_WEIGHT` parameter
 
-Small haulers are a CPU drain. Constrain how small capacity increments may be. Default: 800
+Small haulers are a CPU drain. Constrain how small hauler creeps may be. Default: 800
+
+* `REMOTE_WORKER_MULTIPLIER` parameter
+
+Number of workers spawned per remote mining room. Default: 1
+
+### Memory commands
 
 * `Task.mining.carry(<roomName>, <change>)` command
 
 Changes a mining room's carry capacity and echos the current bias. Omit the <change> argument to only retrieve the setting.
+
+### Diagnostic commands
 
 * `Task.mining.strategies.hauler.maxWeight(<roomName>, <storageRoomInstance>, <livingHaulerList>)` command
 
