@@ -17,7 +17,7 @@ For this guide, I will be using [screepspl.us](https://screepspl.us/services/gra
 4. Fill in your Screeps username and password. If you sign in with Steam, you will have to setup a password on your Screeps account settings.
 5. Login to ScreepsPlus, head to the [agent setup page](https://screepspl.us/agent) and get your token.
 6. Change `sampleConfig` to `false`.
-7. Set 'GRAFANA' to true in your parameter.js (or viral.parameter.js)
+7. Set `GRAFANA` to `true` in your parameter.js (or viral.parameter.js)
 8. Run `node app.js`
 9. Go to [Grafana](https://screepspl.us/grafana)
 
