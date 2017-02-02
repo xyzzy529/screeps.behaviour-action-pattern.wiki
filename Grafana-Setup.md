@@ -20,6 +20,16 @@ For this guide, I will be using [screepspl.us](https://screepspl.us/services/gra
 7. Set `GRAFANA` to `true` in your parameter.js (or viral.parameter.js)
 8. Run `node app.js`
 9. Go to [Grafana](https://screepspl.us/grafana)
+10. Open Dashboard settings (gear icon after Dashboard name) and select Templating. Remove any existing templates and add a new one:
+    1. Variable Name: `rooms`
+    2. Data source: `screepspl.us`
+    3. Refresh: `On Dashboard Load`
+    3. Query: `screeps.rooms.*`
+    4. Multi-value: `true`
+    5. Include All option: `true`
+    6. Value groups/tags Enabled: `true`
+    7. Tags query: `screeps.rooms.*`
+    8. Tag values query: `screeps.rooms.$tag.level`
 
 ## Panel Examples
 
