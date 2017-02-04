@@ -20,9 +20,13 @@ Number of workers spawned per remote mining room. Default: 1
 
 ### Memory commands
 
-* `Task.mining.carry(<roomName>, <change>)` command
+* `Task.mining.carry(<flagRoomName>, <change>)` command
 
 Changes a mining room's carry capacity and echos the current bias. Omit the <change> argument to only retrieve the setting.
+
+* `Task.mining.storage(<flagRoomName>, <storageRoomName>)` command
+
+Requires `REMOTE_HAULER_REHOME: true`. New haulers for the specified goal will deliver resources to the specified room.
 
 ### Diagnostic commands
 
