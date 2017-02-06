@@ -2,18 +2,20 @@ This is a work in progress guide on how to use this repository from RCL 1. Feel 
 
 ## RCL 1
 - Just let it spawn workers to upgrade to RCL 2.
+- `canary` feature - 2 work 1 move miners will spawn.
 
 ## RCL 2
 - Create construction orders for your first extensions.
 - It may also be a good idea to put down an energy container next to your Room Controller now (within 3 squares), though it's not vital.
 - Consider turning on automatic road construction in the settings (parameter.js). Or begin placing your own roads.
+- `canary` feature - 5 work 1 move miners will spawn. Consider building a container directly on each miner.
 
 ## RCL 3
 - Build your first tower.
 - Build more extensions.
 - Begin building walls and ramparts if you haven't already, your tower will repair them up to 2000 with the default settings as of writing.
 - If you didn't do it at RCL 2, build a container next to your room controller (within 3 squares).
-- Build a container next to each of your energy sources in a way that the miner can reach the source and the container. 
+- Build a container next to each of your energy sources in a way that the miner can reach the source and the container.
 
 ## RCL 4
 - Build more extensions.
