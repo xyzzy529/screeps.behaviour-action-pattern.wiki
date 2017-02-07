@@ -1,12 +1,12 @@
-## Master Branch - Stable: [master](https://github.com/ScreepsOCS/screeps.behaviour-action-pattern/archive/master.zip)
+## Master Branch - Stable: [download master.zip](https://github.com/ScreepsOCS/screeps.behaviour-action-pattern/archive/master.zip)
 
 A stable development branch will occasionally be promoted to a master release. If you want a consistent experience use the master release.
 
-## Development Branch - Mostly Stable: [dev](https://github.com/ScreepsOCS/screeps.behaviour-action-pattern/archive/dev.zip)
+## Development Branch - Mostly Stable: [download dev.zip](https://github.com/ScreepsOCS/screeps.behaviour-action-pattern/archive/dev.zip)
 
 The dev branch is the origin and landing point for all feature development. If you like continuous integration and don't mind reporting issues use the dev branch.
 
-## Canary Branch - Unstable: [canary](https://github.com/ScreepsOCS/screeps.behaviour-action-pattern/archive/canary.zip)
+## Canary Branch - Unstable: [download canary.zip](https://github.com/ScreepsOCS/screeps.behaviour-action-pattern/archive/canary.zip)
 
 Features included: [OCS Pull Requests labeled Canary](https://github.com/ScreepsOCS/screeps.behaviour-action-pattern/pulls?q=is%3Apr+is%3Aopen+label%3ACanary)
 
