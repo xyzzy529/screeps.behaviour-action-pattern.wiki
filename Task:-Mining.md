@@ -27,7 +27,20 @@ Changes a mining room's carry capacity and echos the current bias. Omit the <cha
 * `Task.mining.storage(<flagRoomName>, <storageRoomName>)` command
 
 Requires `REMOTE_HAULER_REHOME: true`. New haulers for the specified goal will deliver resources to the specified room.
+Example commands and output:
+```
+ > Task.mining.storage("W74S42")
+ Task.mining: room W74S42, no custom storage destination
 
+ > Task.mining.storage("W74S42", "W74S43")
+ Task.mining: room W74S42, now sending haulers to W74S43, (was undefined)
+
+ > Task.mining.storage("W74S42")
+ Task.mining: room W74S42, sending haulers to W74S43
+
+ > Task.mining.storage("W74S42", false)
+ Task.mining: room W74S42, cleared custom storage room (was W74S43)
+```
 ### Diagnostic commands
 
 * `Task.mining.strategies.hauler.maxWeight(<roomName>, <storageRoomInstance>, <livingHaulerList>)` command
