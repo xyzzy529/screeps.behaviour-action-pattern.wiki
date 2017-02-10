@@ -6,5 +6,4 @@ Everybody is welcome to join us!
 [OCS map](http://www.leagueofautomatednations.com/a/OCS)  
 [OCS @ Slack](https://screeps.slack.com/messages/ocs)  
 [Get Invite to Slack](http://chat.screeps.com/)
-
-[mail](mailto://ocs@cyberblast.org)
+Once on slack join channel #ocs and say Hello!
