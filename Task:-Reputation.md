@@ -2,6 +2,8 @@
 
 ### Constants
 
+These values are available inside the reputation task.
+
 * `MY_SCORE: 1000`
 
 The default score for the player.
