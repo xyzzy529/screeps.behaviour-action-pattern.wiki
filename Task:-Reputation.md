@@ -18,7 +18,7 @@ Score required to be considered an ally.
 
 Score required to not be considered hostile.
 
-# `NPC_SCORE: -200`
+* `NPC_SCORE: -200`
 
 Default score for NPC usernames.
 
