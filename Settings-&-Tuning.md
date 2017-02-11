@@ -157,7 +157,7 @@ __Parameters to adjust spawning rates__
 
 Tasks are objective based systems which attempt to efficiently control the resources used to achieve a goal. Most are controlled by `viral.parameter.js` values, but a few have in-memory settings. Each task has its own documentation:
 
-* [Mining](../Task:-Mining)
-* [Friend-or-Foe](../Task:-Reputation)
+* [Mining](./Task:-Mining)
+* [Friend-or-Foe](./Task:-Reputation)
 
 Back to [Wiki Home](../)
