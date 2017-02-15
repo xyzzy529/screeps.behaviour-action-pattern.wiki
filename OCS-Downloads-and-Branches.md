@@ -20,7 +20,7 @@ Canary is unstable and will likely include bugs, but it will have the bleeding e
 [download 0.6.0.zip](https://github.com/ScreepsOCS/screeps.behaviour-action-pattern/archive/0.6.0.zip)
 
 * main.js refactored to save CPU and cache code
-* Configurable Remote Harvesting
+* configurable remote harvesting
 * room econ collapse recovery
 * invader detection
 * automatic defenses
