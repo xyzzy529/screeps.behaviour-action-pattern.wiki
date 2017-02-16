@@ -16,8 +16,8 @@ Canary is unstable and will likely include bugs, but it will have the bleeding e
 
 ## Version History
 
-### 0.6.0
-[download 0.6.0.zip](https://github.com/ScreepsOCS/screeps.behaviour-action-pattern/archive/0.6.0.zip)
+### 0.6.1
+[download 0.6.1.zip](https://github.com/ScreepsOCS/screeps.behaviour-action-pattern/archive/0.6.1.zip)
 
 * main.js refactored to save CPU and cache code
 * configurable remote harvesting
@@ -28,4 +28,3 @@ Canary is unstable and will likely include bugs, but it will have the bleeding e
 * many creeps build and repair on driveby
 * trace logging
 * grafana integration
-
