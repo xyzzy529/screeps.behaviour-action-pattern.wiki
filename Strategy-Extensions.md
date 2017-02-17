@@ -88,3 +88,11 @@ client.defaultStrategy.targetScore = function (room1, room2) {
   }
 }
 ```
+
+## Example Strategy Migrations
+
+### recycler and privateer mixin isValidAction for uncharging, withdrawing, and travelling
+
+Moving withdrawing.isValidAction to a strategy lets the direct check for privateer behaviour to be eliminated. Recycler mixins produce a massive simplification to the nextAction function.
+
+https://github.com/ScreepsOCS/screeps.behaviour-action-pattern/pull/693/commits/4f32a1ed019526753fbfd958de8af752170dc4c9
