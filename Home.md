@@ -9,7 +9,8 @@ Welcome to the screeps.behaviour-action-pattern wiki!
 [Actions](./Actions)  
 [Settings & Tuning](./Settings-&-Tuning)  
 [Flags](./Flags)  
-[Custom Module Overrides](./Custom-Module-Overrides)
+[Custom Module Overrides](./Custom-Module-Overrides)  
+[Resource Management and Labs](./Resource-Management)  
 
 [Grafana (Setup & Examples)](./Grafana-Setup)  
 [Guide (Work in Progress)](./How-to-Use-This-Code-(Guide))
