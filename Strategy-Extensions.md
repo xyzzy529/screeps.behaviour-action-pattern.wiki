@@ -89,6 +89,13 @@ client.defaultStrategy.targetScore = function (room1, room2) {
 }
 ```
 
+## Strategy Function Special Requirements
+
+* Strategy functions may never return undefined.
+* If the argument list is empty the strategy function will be returned without invoking.
+  * For example `getStrategyHandler([], 'method')` will return the value of `creep.action.defaultStrategy.method`
+  * Similarly calling `getStrategyHandler([], 'method', 5)` will invoke and return the result of `creep.action.defaultStrategy.method(5)`
+
 ## Example Strategy Migrations
 
 ### recycler and privateer mixin isValidAction for uncharging, withdrawing, and travelling
