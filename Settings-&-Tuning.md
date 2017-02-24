@@ -1,9 +1,22 @@
 **Contents:**  
-[1. Global Parameters](#1-global-parameters)  
-[2. How to adjust Population?](#2-how-to-adjust-population)  
-[3. Task Settings](#3-task-settings)
+[1. Object Accessors](#1-object-accessors)
+[2. Global Parameters](#2-global-parameters)  
+[3. How to adjust Population?](#3-how-to-adjust-population)  
+[4. Task Settings](#4-task-settings)
 
-# 1. Global Parameters
+# 1. Object Accessors
+
+OCS decorates several Screeps API objects with useful accessors.
+
+* **Object cloaking**  
+  Any room object can be hidden from OCS logic using the cloak property.  
+  `<RoomObject>.cloak = <relative ticks|boolean>`
+
+* **Creep trace logging**  
+  Creep activities can be traced using the trace property.  
+  `<Creep>.trace = boolean`
+
+# 2. Global Parameters
 
 Global Parameters can be found in file *parameter.js*.  
 
@@ -100,7 +113,7 @@ Global Parameters can be found in file *parameter.js*.
 * PLAYER_WHITELIST  
   List of friendly players. Will not get attacked when moving into owned rooms. 
 
-# 2. How to adjust Population?
+# 3. How to adjust Population?
 
 Population, the amount of each creep type present, is controlled by adjusting spawning rules.  
 Spawning rules are defined in the Setup files for each creep type. 
@@ -153,7 +166,7 @@ __Parameters to adjust spawning rates__
 * Setup.maxWeight(spawn)  
   Population is not only profiled using creep counts, but also using their weight, which is their price of energy. This function defines the maximal sum of weight from all creeps of that type, which is allowed at a time. May refer to room or game population (Setup.globalMeasurement). 
 
-# 3. Task Settings
+# 4. Task Settings
 
 Tasks are objective based systems which attempt to efficiently control the resources used to achieve a goal. Most are controlled by `viral.parameter.js` values, but a few have in-memory settings. Each task has its own documentation:
 
