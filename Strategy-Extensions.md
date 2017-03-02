@@ -104,4 +104,4 @@ client.defaultStrategy.targetScore = function (room1, room2) {
 
 Moving withdrawing.isValidAction to a strategy lets the direct check for privateer behaviour to be eliminated. Recycler mixins produce a massive simplification to the nextAction function.
 
-https://github.com/ScreepsOCS/screeps.behaviour-action-pattern/pull/693/commits/4f32a1ed019526753fbfd958de8af752170dc4c9
+https://github.com/ScreepsOCS/screeps.behaviour-action-pattern/pull/693/files
