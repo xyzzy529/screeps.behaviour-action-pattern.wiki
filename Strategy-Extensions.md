@@ -2,6 +2,8 @@
 
 Actions represent discrete goals, but the possible targets and variations within an action might have different priorities based on the selected Task or Behaviour. For example haulers will prefer full containers being filled by miners or other rooms, and workers will prefer the closest energy source.
 
+**TL;DR getStrategyHandler will look for a named function in the hierarchy of a Creep's logic. First Task then Behaviour then Action can define standard strategies.**
+
 ## Scoring Functions
 
 The mechanisms of this parameterization is fulfilled by two standard patterns:
