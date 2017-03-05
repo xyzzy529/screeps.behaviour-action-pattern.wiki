@@ -16,11 +16,11 @@ This is a work in progress guide on how to use this repository from RCL 1. Feel 
 - Begin building walls and ramparts if you haven't already, your tower will repair them up to 2000 with the default settings as of writing.
 - If you didn't do it at RCL 2, build a container next to your room controller (within 3 squares).
 - Build a container next to each of your energy sources in a way that the miner can reach the source and the container.
+- Consider sending remote miners to a nearby room with a remote mining flag in that room to harvest some energy (Using a Green/Brown flag). See [Remote Mining](./Remote-Mining)
 
 ## RCL 4
 - Build more extensions.
 - Build a storage container. (Somewhere near your spawn/extensions depending on how you have your room set up.)
-- Consider sending remote miners to a nearby room with a remote mining flag in that room to harvest some energy (Using a Green/Brown flag). Placing container construction sites next to the source(s) in this room as well as road construction sites will spawn a remote worker to build them and is recommended.
 
 ## RCL 5
 - Build more extensions.
