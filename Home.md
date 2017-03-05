@@ -10,8 +10,8 @@ Welcome to the screeps.behaviour-action-pattern wiki!
 [Settings & Tuning](./Settings-&-Tuning)  
 [Flags](./Flags)  
 [Custom Module Overrides](./Custom-Module-Overrides)  
-[Resource Management and Labs](./Resource-Management) 
-[Remote Mining](./Remote-Mining) 
+[Resource Management and Labs](./Resource-Management)  
+[Remote Mining](./Remote-Mining)  
 [Log Filtering with TRACE](./Log-filtering-using-Memory.debugTrace)
 
 [Grafana (Setup & Examples)](./Grafana-Setup)  
