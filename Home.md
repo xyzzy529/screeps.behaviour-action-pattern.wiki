@@ -11,6 +11,7 @@ Welcome to the screeps.behaviour-action-pattern wiki!
 [Flags](./Flags)  
 [Custom Module Overrides](./Custom-Module-Overrides)  
 [Resource Management and Labs](./Resource-Management)  
+[Log Filtering with TRACE](./Log-filtering-using-Memory.debugTrace)
 
 [Grafana (Setup & Examples)](./Grafana-Setup)  
 [Guide (Work in Progress)](./How-to-Use-This-Code-(Guide))
