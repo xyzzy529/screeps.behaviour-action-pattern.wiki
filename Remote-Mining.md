@@ -1,6 +1,6 @@
 Drop a green/brown flag in a room to start remote mining, a reserver will be spawned to reserve the room automatically as well as a remoteMiner for each source in the room and remoteHaulers to meet the anticipated capacity required for hauling to the nearest Storage.
 
-*Always place the flag in walkable terrain as it has been used for pathfinding at various points*
+*Always place the flag on walkable terrain as it has been used for pathfinding at various points*
 
 ## Relevant Parameters
 * MINERS_AUTO_BUILD - miners and remoteMiners will build their own containers if they are missing.
