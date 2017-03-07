@@ -20,7 +20,7 @@ This is a work in progress guide on how to use this repository from RCL 1. Feel 
 
 ## RCL 4
 - Build more extensions.
-- Build a storage container. (Ideally location close to your storage and 1 link)
+- Build a storage container. (Ideally located close to your storage and 1 link)
 
 ## RCL 5
 - Build more extensions.
