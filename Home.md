@@ -4,8 +4,8 @@ Welcome to the screeps.behaviour-action-pattern wiki!
 [About this repository](./About-this-repository)  
 [Description & General Principle](./Description-&-General-Principle)
 
-**Reference:**
-[Guide](./How-to-Use-This-Code-(Guide))
+**Reference:**  
+[Guide](./How-to-Use-This-Code-(Guide))  
 
 [Actions](./Actions)  
 [Creep Types](./Creep-Types)  
@@ -18,11 +18,11 @@ Welcome to the screeps.behaviour-action-pattern wiki!
 [Remote Mining](./Remote-Mining)  
 [Grafana (Setup & Examples)](./Grafana-Setup)  
 [Resource Management and Labs](./Resource-Management)  
-[Log Filtering with TRACE](./Log-filtering-using-Memory.debugTrace)
+[Log Filtering with TRACE](./Log-filtering-using-Memory.debugTrace)  
 
 **Download:**  
-[[OCS Downloads and Branches]]
+[[OCS Downloads and Branches]]  
 
 **Contact:**  
 [Open Collaboration Society](https://github.com/ScreepsOCS/screeps.behaviour-action-pattern/wiki/Open-Collaboration-Society-%5BOCS%5D)  
-[cyberblast](mailto:git@cyberblast.org?subject=screeps.behaviour-action-pattern)
+[cyberblast](mailto:git@cyberblast.org?subject=screeps.behaviour-action-pattern)  
