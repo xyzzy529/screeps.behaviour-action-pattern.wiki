@@ -4,18 +4,21 @@ Welcome to the screeps.behaviour-action-pattern wiki!
 [About this repository](./About-this-repository)  
 [Description & General Principle](./Description-&-General-Principle)
 
-**Reference:**  
-[Creep Types](./Creep-Types)  
-[Actions](./Actions)  
-[Settings & Tuning](./Settings-&-Tuning)  
-[Flags](./Flags)  
-[Custom Module Overrides](./Custom-Module-Overrides)  
-[Resource Management and Labs](./Resource-Management)  
-[Remote Mining](./Remote-Mining)  
-[Log Filtering with TRACE](./Log-filtering-using-Memory.debugTrace)
+**Reference:**
+[Guide](./How-to-Use-This-Code-(Guide))
 
+[Actions](./Actions)  
+[Creep Types](./Creep-Types)  
+[Flags](./Flags)  
+
+**Customization:**  
+[Settings & Tuning](./Settings-&-Tuning)  
+[Custom Module Overrides](./Custom-Module-Overrides)  
+
+[Remote Mining](./Remote-Mining)  
 [Grafana (Setup & Examples)](./Grafana-Setup)  
-[Guide (Work in Progress)](./How-to-Use-This-Code-(Guide))
+[Resource Management and Labs](./Resource-Management)  
+[Log Filtering with TRACE](./Log-filtering-using-Memory.debugTrace)
 
 **Download:**  
 [[OCS Downloads and Branches]]
