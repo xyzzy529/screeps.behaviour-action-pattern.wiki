@@ -24,7 +24,7 @@ Specifically this populates a data structure in room.memory.resources[structureT
 
 ### room.placeRoomOrder(...)
 ```javascript
-Game.rooms['roomName'].placeRoomOrder(<structureId>, <resourceType>, <amount>);
+Game.rooms['roomName'].placeRoomOrder(<orderId>, <resourceType>, <amount>);
 ```
 This function creates a finite room order for a resource that other rooms will try to fulfill. This is a multistage process that can take some time.
 
