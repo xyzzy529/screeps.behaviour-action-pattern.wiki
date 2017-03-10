@@ -62,3 +62,6 @@ This will register the two identified labs as the "seed" labs of a burstable rea
 ## Notes
 
 * Currently room orders are placed in action.reallocating when creeps cannot find a needed resource in their room. This should probably get moved into the room tick instead.
+* Room orders will take all available resources without checking if the victim room actually needs the resource. So ... try not to place multiple room orders in nearby rooms for the same resource. :)
+* Queued reactor reactions will get confused if the same resource is consecutively queued to the same seed lab. i.e. GO followed by GH will get stuck on the G of the GH order.
+* Room prototype extensions for powerSpawn and nuker (possibly others) are currently broken.
