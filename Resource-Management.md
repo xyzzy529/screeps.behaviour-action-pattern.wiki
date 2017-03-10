@@ -62,4 +62,3 @@ This will register the two identified labs as the "seed" labs of a burstable rea
 ## Notes
 
 * Currently room orders are placed in action.reallocating when creeps cannot find a needed resource in their room. This should probably get moved into the room tick instead.
-* Multi-tier lab reactions are currently really dumb when selecting slave labs. What happens is this: master lab finds all labs in range 2, then chooses the first 2 to have been constructed as the slave labs. the slaves then repeat this process as necessary. this is very naive and will _usually_ fail with a normal lab layout like flower.
