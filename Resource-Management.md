@@ -34,23 +34,30 @@ At that point the room tick will process the room.terminalBroker() function whic
 
 ### room.placeReactionOrder(...)
 ```javascript
-Game.rooms['roomName'].placeReactionOrder(<labId>, <resourceType>, <amount>);
+Game.rooms['roomName'].placeReactionOrder(<orderId>, <resourceType>, <amount>);
 ```
 Here's where it gets fun. :)
 
-This function will tell a lab to start creating a finite amount of a given resource (unless you use the totally valid javascript value Infinity for the amount of course). The chosen lab will become the master lab. The function will then attempt to find nearby labs to use as slave labs. This currently works reliably for single tier reactions. Automatic selection for multi tier reactions is very sketchy right now and will be improved. The current plan is to focus on the flower layout due to its versatility:
+This function will tell a lab to start creating a finite amount of a given resource (unless you use the totally valid javascript value Infinity for the amount of course). If the orderId is the id of a lab then the chosen lab will become the master lab of a basic reaction. The function will then attempt to find nearby labs to use as slave labs.
+
+Otherwise the reaction order will be placed at the room level and will be filled by "reactors" which are groups of labs working as a set. Reactors must first be registered using an appropriate command. The currently recommended layout is the flower reactor.
+
+Data is stored in room.memory.resources[structureType][structureIdx] next to the structure orders for basic reactions and in room.memory.resources.reactions for room level reactor orders.
+
+### room.registerReactorFlower(...)
+```javascript
+Game.rooms['roomName'].registerReactorFlower(<labId_a>, <labId_b>);
+```
+This will register the two identified labs as the "seed" labs of a burstable reactor. Technically this system should work for various lab layouts as long as the two seed labs are both within 2 squares of all other labs. The recommended flower layout is shown below. The two labs labeled 'S' should be given to this function as the seed labs. The quantity of 'L' reactors is not important ... 3 labs can be registered as a flower at RCL6.
 
 ```
-.......
-..LL.L.
-.LL.LL.
-.L.LL..
-.......
+......
+..LL..
+.LS.L.
+.L.SL.
+..LL..
+......
 ```
-
-Data is stored in room.memory.resources[structureType][structureIdx] next to the structure orders.
-
-_Logxen: This function is probably going to get an extra (optional) parameter to help control the labs. sometimes one wants to make several different compounds. sometimes one wants to use all 10 labs to make one compound as fast as possible._
 
 ## Notes
 
