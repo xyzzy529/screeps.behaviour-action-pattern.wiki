@@ -16,6 +16,11 @@ Canary is unstable and will likely include bugs, but it will have the bleeding e
 
 ## Version History
 
+### 2017 March Release Candidate 1
+[download 0.6.2.zip](https://github.com/ScreepsOCS/screeps.behaviour-action-pattern/archive/2017-03-rc1.zip)
+
+* TODO changelog
+
 ### 0.6.2
 [download 0.6.2.zip](https://github.com/ScreepsOCS/screeps.behaviour-action-pattern/archive/0.6.2.zip)
 
