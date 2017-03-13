@@ -9,10 +9,10 @@ In other words: *Behaviour* defines which *Action* has to be done, respecting th
 > 
 > __*Behaviour*__ defines which *Action* the creep should do in the current loop and how this decision is made. 
 > 
-> __*Action*__ describes a certain order or immediate goal that a single creep is currently working at.   
+> __*Action*__ describes a certain order or immediate goal that a single creep is currently working at. In game terms an Action is a combination of Screeps *Intents*.   
 >
-> __*Task*__ is a part of the OCS engine that reacts to flags and changes in the game state in order to control structures or to override Actions on a limited basis.
+> __*Task*__ is a part of the OCS engine that reacts to flags and changes in the game state in order to control structures or to override *Actions* on a limited basis.
 >
-> __*[Strategy](./Strategy-Extensions)*__ is a means of parameterizing Actions primarily based on the assigned Task and Behaviour.
+> __*[Strategy](./Strategy-Extensions)*__ is a means of parameterizing *Actions* primarily based on the assigned *Task* and *Behaviour*.
 
 Next Page: [Creep Types](./Creep-Types)
