@@ -49,7 +49,7 @@ _Further structures except the first spawn will need to be set manually!_
 Each claim.spawn flag will allow the spawns to build up to 2 additional pioneers.  
 Sends pioneers to a room which will behave like workers.  
 
-*__green / yellow = claim.delivery flag_
+*__green / yellow = claim.delivery flag__
 If you place down a claim.delivery flag depending on what room you put the flag in it will rob energy from a friendly  room and deliver the resources there.
 
 The dictionary of flag colors and their meaning is implemented in file global.js under `FLAG_COLOR`.
