@@ -91,6 +91,19 @@ client.defaultStrategy.targetScore = function (room1, room2) {
 }
 ```
 
+### Explain API
+
+Each Strategy Agent can be asked to explain who they are and what they are doing:
+
+```
+> Game.getObjectById('58d2eb8ca45ad69f4dbdf5f2').explain()
+< [creep hauler-1250-2]: ttl:152 pos:[room W24N19 pos 8,26] assigned:[storing,hauler,]
+```
+
+The creep's responsibility to explain its current critical state (e.g. ttl and position) is specified using the `explainAgent(agent)` function.
+
+Each client (e.g. action, behaviour, task, squad) can explain their specific agenda using the `explain(agent)` function.
+
 ## Strategy Function Special Requirements
 
 * Strategy functions may never return undefined.
