@@ -6,6 +6,7 @@ Welcome to the screeps.behaviour-action-pattern wiki!
 
 **Reference:**  
 [Guide](./How-to-Use-This-Code-(Guide))  
+[Diagnostics](./How-to-Debug-This-Code-(Diagnostics))
 
 [Actions](./Actions)  
 [Creep Types](./Creep-Types)  
