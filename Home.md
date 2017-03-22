@@ -19,6 +19,7 @@ Welcome to the screeps.behaviour-action-pattern wiki!
 [Grafana (Setup & Examples)](./Grafana-Setup)  
 [Resource Management and Labs](./Resource-Management)  
 [Log Filtering with TRACE](./Log-filtering-using-Memory.debugTrace)  
+[Profiling](./Profiling)    
 
 **Download:**  
 [[OCS Downloads and Branches]]  
