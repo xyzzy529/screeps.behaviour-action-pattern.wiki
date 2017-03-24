@@ -49,6 +49,8 @@ _Further structures except the first spawn will need to be set manually!_
 Each claim.spawn flag will allow the spawns to build up to 2 additional pioneers.  
 Sends pioneers to a room which will behave like workers.  
 
+* __purple / white = labTech flag__
+labTech is a modified hauler which will focus primarily on the reallocate task to move power, minerals and energy between terminals/labs/powerSpawn. 
 
 The dictionary of flag colors and their meaning is implemented in file global.js under `FLAG_COLOR`.
 
