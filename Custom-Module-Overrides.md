@@ -29,6 +29,19 @@ module.exports = mod;
 Now deploy that to screeps and, again, call `getPath('parameter', true)` from the console. 
 The response will always be the name of the base file (`./parameter` or `./custom.parameter`). But your viral infection of that file arrived. 
 
+In the event the item you want to override is an object, for example `VISUALS` in parameters, and you don't want to copy the whole object (as that would resolve the left out variables as `undefined`), you only need to specify the keys you wish to change:
+
+```
+const mod = {
+    VISUALS: {
+        LABS: false,
+    },
+};
+module.exports = mod;
+```
+
+The above would only change `VISUALS.LABS` instead of `VISUALS.*` making it easier for you to override only what you want.
+
 You can do this for every file, except main.js. 
 
 If you push commits to the repository your `viral.*` files will be ignored.
