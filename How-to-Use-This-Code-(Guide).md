@@ -1,5 +1,8 @@
 This is a work in progress guide on how to use this repository from RCL 1. Feel free to contribute from your own experience. Keep in mind that how you play greatly depends on your own play-style.
 
+## First Spawn
+- Place your spawn near a source which has 3 or more adjacent squares not blocked by walls. Leave 2-3 squares between the spawn and the source to let your Creeps navigate around each other more easily.
+
 ## RCL 1
 - Just let it spawn workers to upgrade to RCL 2.
 
@@ -33,7 +36,7 @@ This is a work in progress guide on how to use this repository from RCL 1. Feel 
 - Build more extensions.
 - Build an extractor on your mineral. Build a container within 2 squares. 
 - Build a terminal near your storage. Check parameter.js and adjust settings for sale/storage amounts for minerals if you like. Your storage can hold 1,000,000 total of any combination of energy and minerals.
-- Build 3 labs if you like. (Not utilized or supported by the code as of 1/25/2017.)
+- Build 3 labs if you like. See the resource management documentation: [[Resource-Management]].
 - It's ideal that when you're at RCL 6 you have 2-3 remote mining rooms set up, per owned room.
 
 ## Second Room 
