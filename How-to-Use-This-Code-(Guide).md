@@ -1,6 +1,7 @@
 This is a work in progress guide on how to use this repository from RCL 1. Feel free to contribute from your own experience. Keep in mind that how you play greatly depends on your own play-style.
 
 ## First Spawn
+- Find a room which has few swamps slowing access to the sources and controller. A diagonal move is the same cost as a cardinal move. Screeps uses the [Chebyshev Metric](https://en.wikipedia.org/wiki/Chebyshev_distance) for movement.
 - Place your spawn near a source which has 3 or more adjacent squares not blocked by walls. Leave 2-3 squares between the spawn and the source to let your Creeps navigate around each other more easily.
 
 ## RCL 1
@@ -11,6 +12,7 @@ This is a work in progress guide on how to use this repository from RCL 1. Feel 
 - To get upgraders to spawn, build a container next to your Room Controller now (within 3 squares).
 - To stop energy piles evaporating build a container on top of your miners.
 - For defense priority omit all construction.
+- If your Creeps are getting stuck in the swamp place a few roads to bridge the gaps. (these are expensive)
 
 ## RCL 3
 - Build your first tower (defense priority)
