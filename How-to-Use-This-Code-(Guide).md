@@ -7,6 +7,7 @@ This is a work in progress guide on how to use this repository from RCL 1. Feel 
 - Create construction sites for your first extensions.
 - To get upgraders to spawn, build a container next to your Room Controller now (within 3 squares).
 - To stop energy piles evaporating build a container on top of your miners.
+- For defense priority omit all construction.
 
 ## RCL 3
 - Build your first tower (defense priority)
