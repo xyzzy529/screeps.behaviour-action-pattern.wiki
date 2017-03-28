@@ -1,4 +1,6 @@
-This is a work in progress guide on how to use this repository from RCL 1. Feel free to contribute from your own experience. Keep in mind that how you play greatly depends on your own play-style.
+This is a work in progress guide on how to use this repository from scratch. Feel free to contribute from your own experience. Keep in mind that how you play greatly depends on your own play-style.
+
+When deciding on what version of OCS to run, check the [[OCS-Downloads-and-Branches]] page.
 
 ## First Spawn
 - Find a room which has few swamps slowing access to the sources and controller. A diagonal move is the same cost as a cardinal move. Screeps uses the [Chebyshev Metric](https://en.wikipedia.org/wiki/Chebyshev_distance) for movement.
