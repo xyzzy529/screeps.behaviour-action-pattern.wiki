@@ -12,7 +12,7 @@ When deciding on what version of OCS to run, check the [[OCS-Downloads-and-Branc
 ## RCL 2
 - Create construction sites for your first extensions.
 - To get upgraders to spawn, build a container next to your Room Controller now (within 3 squares).
-- To stop energy piles evaporating build a container on top of your miners. (Optional)
+- To stop energy piles evaporating build a container on top of each of your miners. (Optional)
 - For defense priority omit all construction.
 - If your Creeps are getting stuck in the swamp place a few roads to bridge the gaps. (these are expensive)
 
